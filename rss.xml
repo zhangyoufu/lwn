@@ -1,0 +1,265 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+	<channel>
+		<title>LWN.net</title>
+		<link>https://lwn.net</link>
+		<description> LWN.net is a comprehensive source of news and opinions from
+        and about the Linux community.  This is the main LWN.net feed,
+        listing all articles which are posted to the site front page.
+</description>
+		<language>en-us</language>
+		<pubDate>Sat, 05 Dec 2026 16:40:59 +0000</pubDate>
+		<lastBuildDate>Sat, 05 Dec 2026 16:40:59 +0000</lastBuildDate>
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<webMaster>lwn@lwn.net</webMaster>
+		<ns0:link href="https://zhangyoufu.github.io/lwn/rss.rdf" rel="self" type="application/rss+xml" />
+		<ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+		<item>
+			<title>Security updates for Friday</title>
+			<link>https://lwn.net/Articles/1111598/</link>
+			<guid>https://lwn.net/Articles/1111598/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), &lt;b&gt;Debian&lt;/b&gt; (chromium, freeradius, libvisio, mercurial, openssl, and tiff), &lt;b&gt;Fedora&lt;/b&gt; (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), &lt;b&gt;Mageia&lt;/b&gt; (nodejs, perl-Dancer2, and spice), &lt;b&gt;Oracle&lt;/b&gt; (.NET 10.0, gcc, glibc, and nodejs22), &lt;b&gt;Slackware&lt;/b&gt; (ffmpeg and xz), &lt;b&gt;SUSE&lt;/b&gt; (libbd_btrfs-devel, libnetpbm-devel, nova, open-vm-tools, perl-CGI, perl-Email-Sender, perl-HTTP-Body, perl-Net-IDN-Encode, perl-SQL-Abstract, pluto, polaris, python-Django, and xrdp), and &lt;b&gt;Ubuntu&lt;/b&gt; (aodh, cimg, gdm3, gegl, gstreamer1.0, hplip, ipsec-tools, kamailio, kedpm, libbson-xs-perl, libexif, libfile-find-rule-perl, libgd-perl, libgphoto2, libhtml-parser-perl, libjdom1-java, libjson-xs-perl, libmaxminddb, libpgjava, libxml-parser-perl, lynis, mapserver, modules, mongo-c-driver, mujs, nasm, nbd, openh264, opensaml, optipng, orthanc, perl, php-horde-crypt, php-horde-data, php-horde-form, php-horde-image, php-horde-imp, pymatgen, python-reportlab, rsyslog, ruby-oj, samba, scrollz, shibboleth-sp, smb4k, sqlite3, starlette, tcpdf, tiff, twitter-bootstrap3, w3m, and yubikey-val).
+</description>
+			<pubDate>Fri, 04 Dec 2026 14:15:12 +0000</pubDate>
+		</item>
+		<item>
+			<title>NixOS 26.11 released</title>
+			<link>https://lwn.net/Articles/1111447/</link>
+			<guid>https://lwn.net/Articles/1111447/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>&lt;a href="https://nixos.org/blog/announcements/2026/nixos-2611/"&gt;Version
+26.11&lt;/a&gt; of the NixOS distribution has been released.  This release
+includes 8,486 new packages, on top of the 23,965 existing packages that
+have been updated.  Significant updates include GNOME&amp;#160;51 and
+GCC&amp;#160;16.</description>
+			<pubDate>Thu, 03 Dec 2026 23:50:04 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Thursday</title>
+			<link>https://lwn.net/Articles/1111407/</link>
+			<guid>https://lwn.net/Articles/1111407/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, python-markdown, python-pyasn1, rsyslog, thunderbird, and xorg-x11-server-Xwayland), &lt;b&gt;Debian&lt;/b&gt; (cups, linux-6.12, nginx, prosody, and wireless-regdb), &lt;b&gt;Fedora&lt;/b&gt; (asymptote, cjose, composer, freerdp, java-25-openjdk, mysql8.4, python-virtualenv, roundcubemail, rust-rpm-sequoia, and tpm2-tss), &lt;b&gt;Mageia&lt;/b&gt; (mongo-c-driver, ruby, and vim), &lt;b&gt;Oracle&lt;/b&gt; (edk2, emacs, fence-agents, firefox, freerdp, frr, frr10, gimp, git, git-lfs, grafana, grafana-pcp, json-glib, kernel, libfontenc, libgsf, libmodulemd, libreswan, mariadb11.8, mariadb:10.11, maven:3.9, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, oci-seccomp-bpf-hook, oVirt 4.5 ovirt-engine-keycloak, postgresql16, postgresql:15, postgresql:16, postgresql:18, python-markdown, python-pyasn1, python-urwid, python3.9, qt6-qt5compat, rsyslog, ruby, thunderbird, tomcat, and xorg-x11-server-Xwayland), &lt;b&gt;Slackware&lt;/b&gt; (wpa_supplicant), &lt;b&gt;SUSE&lt;/b&gt; (argocd-cli, dolphin, gleam, golang-github-prometheus-alertmanager, google-extension-manager, guava, hivex, java-1_8_0-openj9, kdeconnect-kde, and libaec-devel), and &lt;b&gt;Ubuntu&lt;/b&gt; (adminer, alsa-lib, ark, atop, botan3, c-icap, checkstyle, cjose, cockpit, commons-io, couchdb, csync2, cyrus-sasl2, datatables.js, discount, djangorestframework, dlt-daemon, dom4j, emacs, evince, evolution, filezilla, firewalld, freeipa, freerdp3, fusiondirectory, gegl, giflib, gpgme1.0, gst-libav1.0, ikiwiki, imagemagick, ircii, jpeg-xl, kdepim-runtime, ksh, ldb, libdata-entropy-perl, libeot, libjdom2-java, libmatio, libmicrohttpd, librest, libsdl2-image, libstb, libusrsctp, libyang, lldpd, lucene-solr, mbedtls, mercurial, mgetty, milkytracker, mistral-dashboard, mkvtoolnix, mpv, mruby, nasm, netatalk, nghttp2, node-log4js, node-postcss, node-tmp, node-xml2js, ntp, opendkim, openexr, openssl, osslsigncode, pdfcrack, pgbouncer, pidgin, puma, pymongo, python-h2, python-jwcrypto, python-treq, r-cran-gh, r-cran-readxl, radare2, rapidjson, ruby-httparty, ruby-i18n, ruby-rails-html-sanitizer, ruby-yajl, sddm, sendmail, sentry-python, simplesamlphp, slirp, slurm-wlm, spice-gtk, sqlite3, teeworlds, tinc, trapperkeeper-authorization-clojure, tryton-sao, undertow, unrar-nonfree, util-linux, vtk9, xawtv, xfig, xfpt, xterm, xymon, and zoneminder).
+</description>
+			<pubDate>Thu, 03 Dec 2026 13:52:30 +0000</pubDate>
+		</item>
+		<item>
+			<title>Julia 1.13 brings REPL improvements and more</title>
+			<link>https://lwn.net/Articles/1108153/</link>
+			<guid>https://lwn.net/Articles/1108153/</guid>
+			<dc:creator>jake</dc:creator>
+			<description>Version&amp;#160;1.13 of &lt;a href="https://julialang.org/"&gt;Julia&lt;/a&gt; was &lt;a
+href="https://julialang.org/blog/2026/09/julia-1.13-highlights/index.html"&gt;released&lt;/a&gt;
+on September 10, 2026. Julia is a general-purpose language especially well
+suited to high-performance numerical computing. Its expressiveness, speed, and &lt;a href="https://arstechnica.com/science/2020/10/the-unreasonable-effectiveness-of-the-julia-programming-language/"&gt;composability&lt;/a&gt; have made it increasingly popular with scientists and mathematicians.
+We last looked at Julia &lt;a href="https://lwn.net/Articles/1044280/"&gt;one year ago&lt;/a&gt;, in a
+review of the 1.12&amp;#160;release. The newest version features an enhanced
+read-eval-print loop (REPL), a GUI for installation, a smoother developer experience, and an assortment of performance improvements.
+</description>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>LWN.net Weekly Edition for November 19, 2026</title>
+			<link>https://lwn.net/Articles/1107147/</link>
+			<guid>https://lwn.net/Articles/1107147/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Inside this week's LWN.net Weekly Edition:
+        &lt;p&gt;
+        &lt;ul&gt;
+&lt;li&gt; &lt;a href="https://lwn.net/Articles/1107147/"&gt;Front&lt;/a&gt;: C++26 standard; Buildroot; Faster futexes; Zellij; Julia language.
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1107149/"&gt;Briefs&lt;/a&gt;: Glasswing; NGINX RCE; XRAID; Manjaro nonprofit; 30 years of curl; MATE; Redict deprecated; Rust 1.100; Quotes; ...
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1107150/"&gt;Announcements&lt;/a&gt;: Newsletters, conferences, security updates, patches, and more.
+            &lt;/ul&gt;
+
+        </description>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Zellij manages terminal workspaces with style</title>
+			<link>https://lwn.net/Articles/1106913/</link>
+			<guid>https://lwn.net/Articles/1106913/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://zellij.dev"&gt;Zellij&lt;/a&gt; is a relatively new entrant in the
+&lt;a
+href="https://en.wikipedia.org/wiki/Terminal_multiplexer"&gt;terminal-multiplexer&lt;/a&gt;
+category. Like &lt;a href="https://www.gnu.org/software/screen/"&gt;GNU
+Screen&lt;/a&gt; and &lt;a href="https://github.com/tmux/tmux/wiki"&gt;tmux&lt;/a&gt; it gives
+users the ability to manage a workspace inside a terminal with split panes,
+provides session management, and so forth; but Zellij also includes a web server for
+browser access to a terminal session, is extensible via a plugin API, and is likely
+more beginner-friendly than its predecessors. Its most recent release, &lt;a
+href="https://github.com/zellij-org/zellij/releases/tag/v0.46.0"&gt;version&amp;#160;0.46&lt;/a&gt;,
+adds a standalone terminal emulator, a built-in inbox for notifications, and a settings
+screen so users can configure the application without fussing with
+configuration files. While the low version number might suggest that it is not
+yet ready for serious use, it seems stable and full-featured enough to
+meet the needs of many users.&lt;/p&gt;
+</description>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>C++26 contract confusion</title>
+			<link>https://lwn.net/Articles/1105400/</link>
+			<guid>https://lwn.net/Articles/1105400/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+The
+&lt;a href="https://en.wikipedia.org/wiki/International_Organization_for_Standardization"&gt;
+International Organization for Standardization&lt;/a&gt; (ISO) has blessed seven C++
+language revisions since 1998.
+The language is mostly developed by ISO's
+&lt;a href="https://www.open-std.org/jtc1/sc22/wg21/"&gt;
+Working Group 21&lt;/a&gt;, which
+considers proposed additions and amendments, integrates them into a document,
+and then presents that document to the main ISO body to be voted on as a
+standard. On October&amp;#160;23, for the first time ever, ISO declined to ratify a document
+presented by Working Group 21, leaving the future of the C++26 standard in
+doubt. The decision was driven by controversy around a proposed new "contracts"
+feature that would add pre- and post-conditions to function signatures.
+&lt;/p&gt;
+</description>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>25 years of Buildroot</title>
+			<link>https://lwn.net/Articles/1103395/</link>
+			<guid>https://lwn.net/Articles/1103395/</guid>
+			<dc:creator>jake</dc:creator>
+			<description>&lt;a href="https://buildroot.org/"&gt;Buildroot&lt;/a&gt; maintainer Peter Korsgaard
+gave a &lt;a href="https://osselceu2026.sched.com/event/f9c6efe062af6ec8de28f2b67b84e112"&gt;presentation&lt;/a&gt; about the long history of the build tool for embedded
+Linux systems at the 2026 &lt;a
+href="https://events.linuxfoundation.org/embedded-linux-conference-europe/"&gt;Embedded
+Linux Conference Europe&lt;/a&gt;.  In it, he covered more than just the past 25
+years, looking at the current status of the project as well as what to
+expect in Buildroot's future. It was an interesting view inside this long-running project that
+has been a mainstay of the embedded-Linux world throughout almost all of
+this century.
+</description>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>A new generation of futexes</title>
+			<link>https://lwn.net/Articles/1102988/</link>
+			<guid>https://lwn.net/Articles/1102988/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>&lt;a href="https://man7.org/linux/man-pages/man7/futex.7.html"&gt;Futexes&lt;/a&gt;
+are a kernel subsystem that provides support for fast mutexes
+in user space.  While futexes can indeed be fast, they are not fast enough
+for a number of users.  Partly as a result of that, the implementation of
+futexes has grown in complexity over the years, with two basic variants
+on offer.  The desire for faster futexes remains, though, and that inspires
+new patches, including &lt;a
+href="https://lwn.net/ml/all/20260917043339.2093426-1-suleiman@google.com"&gt;this series
+from Suleiman Souhlal&lt;/a&gt; adding a third futex class called "futex PING"
+for "priority inheritance next generation".
+</description>
+			<pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Mastodon 5.0 released</title>
+			<link>https://lwn.net/Articles/1111126/</link>
+			<guid>https://lwn.net/Articles/1111126/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://blog.joinmastodon.org/2026/12/mastodon-5.0/"&gt;Version 5.0&lt;/a&gt;
+of the Mastodon fediverse platform has been released. Notable changes in this
+release include a number of user-interface changes, moving moderation tools into
+a single page, a performance fix that reduces the number of notifications sent
+to other servers when accounts are deleted, and more.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Wed, 02 Dec 2026 17:57:49 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Wednesday</title>
+			<link>https://lwn.net/Articles/1111100/</link>
+			<guid>https://lwn.net/Articles/1111100/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), &lt;b&gt;Debian&lt;/b&gt; (libheif and okular), &lt;b&gt;Fedora&lt;/b&gt; (chromium, copyparty, coturn, flatpak, fluidsynth, fontconfig, java-25-openjdk, krb5, libfontenc, libgsf, libXfont2, mariadb-connector-c, mediawiki, mod_auth_openidc, nodejs-pnpm12, p11-kit, perl-Cpanel-JSON-XS, perl-Net-DNS, python-pillow, rust-crypto-primes, rust-pkcs1, rust-pkcs1_0.7, rust-rsa, rust-rsa0.9, tcpreplay, and thunderbird), &lt;b&gt;Red Hat&lt;/b&gt; (golang-github-openprinting-ipp-usb, grafana, and oci-seccomp-bpf-hook), &lt;b&gt;SUSE&lt;/b&gt; (alloy, ansible-14, ansible-core, libQt6Core5Compat6, open-vm-tools, poppler, python, python-grpcio, rsync, scribus, tpm2.0-tools, and xrdp), and &lt;b&gt;Ubuntu&lt;/b&gt; (admesh, axis, bacula, boost1.83, burp, ca-certificates, cfitsio, chicken, commons-io, commons-vfs, condor, dropbear, duktape, expat, fort-validator, freeplane, g810-led, gajim, geographiclib, git, golang-github-gorilla-csrf, gst-plugins-good1.0, gunicorn, hdf5, hsqldb, imagemagick, ioquake3, jq, junit4, kildclient, knot, libapreq2, libetpan, libgit2, libjettison-java, libofx, libpam-tacplus, libpdfbox-java, libsmpp34, libspreadsheet-xlsx-perl, libtext-csv-xs-perl, libtorrent-rasterbar, lightdm-gtk-greeter, log4cxx, mactelnet, miniupnpd, mosquitto, network-manager-l2tp, node-bl, node-cached-path-relative, node-ini, node-send, novnc, openexr, partclone, pgagent, pgpdump, pgpool2, php-horde-mime-viewer, php-nesbot-carbon, phpunit, poco, python-bottle, python-scciclient, qbittorrent, rtpengine, ruby-excon, ruby-gon, ruby-haml, ruby-json-jwt, ruby-kaminari, ruby-nokogiri, ruby-rack-cors, ruby-tzinfo, ruby-zip, sleuthkit, sphinxsearch, sqlite3, tnef, tryton-proteus, usbguard, xmedcon, xmltooling, xtrlock, and zvbi).
+</description>
+			<pubDate>Wed, 02 Dec 2026 14:05:07 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Tuesday</title>
+			<link>https://lwn.net/Articles/1110805/</link>
+			<guid>https://lwn.net/Articles/1110805/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), &lt;b&gt;Debian&lt;/b&gt; (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), &lt;b&gt;Fedora&lt;/b&gt; (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), &lt;b&gt;Mageia&lt;/b&gt; (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), &lt;b&gt;Oracle&lt;/b&gt; (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), &lt;b&gt;Red Hat&lt;/b&gt; (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), &lt;b&gt;SUSE&lt;/b&gt; (bson-devel, bubblewrap, flatpak, eog, java-11-openj9, java-17-openj9, java-21-openj9, java-25-openj9, krb5, krb5-mini, libevent, libinih-devel-63, libQt6HttpServer6, libtirpc, libyang, podman, proftpd, python3-libmount, util-linux, util-linux-systemd, python313-autobahn, python313-tornado6, spice, unbound, util-linux, and xwayland), and &lt;b&gt;Ubuntu&lt;/b&gt; (activemq, aom, apache-log4j2, awstats, ca-certificates, caddy, courier-authlib, cyrus-sasl2, e2guardian, eglibc, glibc, exim4, firebird3.0, fluidsynth, gdal, gdcm, golang-glog, grpc, gsasl, hyperkitty, icu, inkscape, isync, jackson-core, leptonlib, libcommons-fileupload-java, libdbi-perl, libevent, libgetdata, libowasp-esapi-java, libspring-java, libssh2, libyaml-syck-perl, lightdm, mat2, mbedtls, mutt, mydumper, nagios4, nasm, nbconvert, network-manager-iodine, node-loader-utils, node-shell-quote, ntfs-3g, octavia, openrazer, pam, php-horde-turba, phppgadmin, powerline-gitstatus, puredata, python-flask-httpauth, python-pip, python3.12, qt6-base, qt6-5compat, qtbase-opensource-src, qtsvg-opensource-src, request-tracker4, ros-actionlib, rsync, rsyslog, ruby-git, ruby-json, ruby-oauth2, ruby-saml, slang2, tcpflow, tesseract, vlc, xmlbeans, zaqar, zip, and znc).
+</description>
+			<pubDate>Tue, 01 Dec 2026 13:29:04 +0000</pubDate>
+		</item>
+		<item>
+			<title>Final 5.x stable kernels</title>
+			<link>https://lwn.net/Articles/1110634/</link>
+			<guid>https://lwn.net/Articles/1110634/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Greg Kroah-Hartman has announced the release of the &lt;a
+href="https://lwn.net/Articles/1110635/"&gt;5.15.227&lt;/a&gt; and &lt;a
+href="https://lwn.net/Articles/1110636/"&gt;5.10.276&lt;/a&gt; kernels. These are the last releases for
+the 5.15.x and 5.10.x series, they are now at their end of life. Users are
+advised to move to a newer kernel series.
+&lt;p&gt;
+In fact, they are &lt;a
+href="https://git.kernel.org/pub/scm/docs/kernel/website.git/commit/?id=88ab2aae5c0a747cc7cc5277466a24a99368e3d1"&gt;strongly
+advised&lt;/a&gt; to do so:
+&lt;p&gt;
+&lt;blockquote class="bq"&gt;
+	For some "proof" for why no one should be using these trees anymore, as
+	of this moment in time, the last 5.15.y and 5.10.y kernel releases still
+	have the following numbers of unfixed CVEs in their tree:
+	&lt;blockquote&gt;
+	Total Vulnerable CVEs in 5.10.276 : 2366&lt;br&gt;
+	Total Vulnerable CVEs in 5.15.227 : 2264
+	&lt;/blockquote&gt;
+	that number will only just increase now over time.
+&lt;/blockquote&gt;</description>
+			<pubDate>Tue, 01 Dec 2026 13:25:49 +0000</pubDate>
+		</item>
+		<item>
+			<title>A new approach to Raspberry Pi OS releases</title>
+			<link>https://lwn.net/Articles/1110588/</link>
+			<guid>https://lwn.net/Articles/1110588/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Raspberry Pi has &lt;a
+href="https://www.raspberrypi.com/news/a-new-approach-to-raspberry-pi-os-releases/"&gt;announced&lt;/a&gt;
+that it will be speeding up its release of installation images and making 
+browser installation a post-installation option due the influx of LLM-discovered
+security vulnerabilities:&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;We used to update our release images whenever we had made significant changes
+â€” usually every few months. But from now on, the images available on our &lt;a
+href="https://www.raspberrypi.com/software/operating-systems/"&gt;downloads
+page&lt;/a&gt; will be updated every day. If you download an image, you can be
+confident that it contains all the latest patches and fixes released within the
+last couple of days, and is bang up to date as a result. You should obviously
+continue to update it on a regular basis, but at least you will be starting with
+something that is as secure as we can make it!&lt;/p&gt;
+
+&lt;p&gt;To further reinforce this, and bearing in mind that a significant proportion
+of exploits are being found in browsers, we are no longer including either
+Chromium or Firefox in the download images. In the past, when you ran the
+first-boot wizard, you were prompted to choose which of them to make the
+default; that page now offers to install one or the other for you instead. For
+people who don't ever need to use a browser, this means that there won't be one
+on the system at all, and that hence any browser-based vulnerabilities can never
+affect them.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Mon, 30 Nov 2026 15:50:36 +0000</pubDate>
+		</item>
+		<item>
+			<title>code.opensuse.org shutting down</title>
+			<link>https://lwn.net/Articles/1110585/</link>
+			<guid>https://lwn.net/Articles/1110585/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>The &lt;a href="https://lwn.net/ml/all/bc-6b0c7500-15-192bd740@71155287"&gt;announcement&lt;/a&gt; of
+the shutdown of the &lt;a
+href="https://code.opensuse.org/"&gt;code.opensuse.org&lt;/a&gt; forge system has
+gone out, with an effective date of December&amp;#160;7.  "&lt;q&gt;It has long been
+in violation of our policy, and is likely already of limited usefulness to
+the community due to stability and security issues.&lt;/q&gt;"</description>
+			<pubDate>Mon, 30 Nov 2026 14:53:14 +0000</pubDate>
+		</item>
+	</channel>
+</rss>
