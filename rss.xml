@@ -1,0 +1,303 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+	<channel>
+		<title>LWN.net</title>
+		<link>https://lwn.net</link>
+		<description> LWN.net is a comprehensive source of news and opinions from
+        and about the Linux community.  This is the main LWN.net feed,
+        listing all articles which are posted to the site front page.
+</description>
+		<language>en-us</language>
+		<pubDate>Sat, 12 Dec 2026 02:55:42 +0000</pubDate>
+		<lastBuildDate>Sat, 12 Dec 2026 02:55:42 +0000</lastBuildDate>
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<webMaster>lwn@lwn.net</webMaster>
+		<ns0:link href="https://zhangyoufu.github.io/lwn/rss.rdf" rel="self" type="application/rss+xml" />
+		<ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+		<item>
+			<title>Fedora Elections open until January 7</title>
+			<link>https://lwn.net/Articles/1113190/</link>
+			<guid>https://lwn.net/Articles/1113190/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+The Fedora engineering steering committee (FESCo) elections for Fedora 45 are
+&lt;a href="https://communityblog.fedoraproject.org/f45-fesco-election-interviews-and-voting-is-live/"&gt;officially open&lt;/a&gt;. That announcement links to interviews with all nine candidates; they are competing for four open seats. People who have contributed to the Fedora project have until January 7 to 
+&lt;a href="https://elections.fedoraproject.org/about/f45%20fesco%20election"&gt;
+cast their votes&lt;/a&gt;.
+&lt;/p&gt;</description>
+			<pubDate>Fri, 11 Dec 2026 17:21:45 +0000</pubDate>
+		</item>
+		<item>
+			<title>A critical Home Assistant bug</title>
+			<link>https://lwn.net/Articles/1113166/</link>
+			<guid>https://lwn.net/Articles/1113166/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>&lt;a
+href="https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/"&gt;Home
+Assistant 2026.12.2&lt;/a&gt; has been released with a fix for &lt;a
+href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/"&gt;a
+bug in the orjson module&lt;/a&gt; that could allow a remote attacker to bypass
+authentication and access a system.  Remote access through Nabu Casa has
+been disabled for all unpatched systems, but can be re-enabled temporarily
+if needed.
+&lt;p&gt;
+Note that an update does &lt;i&gt;not&lt;/i&gt; appear to be available for sites that
+were installed with the &lt;a href="https://lwn.net/Articles/1022252/"&gt;deprecated&lt;/a&gt; "core"
+or "supervised" methods.</description>
+			<pubDate>Fri, 11 Dec 2026 14:45:49 +0000</pubDate>
+		</item>
+		<item>
+			<title>OpenWrt changes its security policy</title>
+			<link>https://lwn.net/Articles/1112900/</link>
+			<guid>https://lwn.net/Articles/1112900/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+The 
+&lt;a href="https://openwrt.org/"&gt;
+OpenWrt project&lt;/a&gt; has 
+&lt;a href="https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html"&gt;
+announced&lt;/a&gt; that it will no longer provide support for previous major releases; each release will only be supported until the next major release is made. The announcement suggests that if any companies are depending on support for older versions of OpenWrt, they may wish to set up something like
+&lt;a href="https://www.freexian.com/lts/debian/"&gt;Debian's long-term support service&lt;/a&gt; with actual funding.
+&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;
+Maintaining older releases requires significant effort. OpenWrt release 
+management is handled by a small group of volunteers in their spare time.
+&lt;/p&gt;
+&lt;p&gt;
+By reducing the number of supported releases, we can focus our limited 
+resources on properly maintaining current versions.
+&lt;/p&gt;
+&lt;p&gt;
+We want to be transparent about these limitations rather than create a 
+false sense of security by promising support we cannot reliably provide.
+&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+			<pubDate>Fri, 11 Dec 2026 14:06:23 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Friday</title>
+			<link>https://lwn.net/Articles/1113163/</link>
+			<guid>https://lwn.net/Articles/1113163/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (.NET 11.0, cups, glibc, httpd and mod_http2, openssl, and redis), &lt;b&gt;Debian&lt;/b&gt; (chromium, emacs, exim4, nsd, opensaml, samba, and tryton-server), &lt;b&gt;Fedora&lt;/b&gt; (ansible, ansible-core, copyparty, curl, ffmpeg, gdm, golang, hostapd, nuclei, python-ezdxf, rust-sequoia-cert-store, rust-sequoia-chameleon-gnupg, rust-sequoia-git, rust-sequoia-net, rust-sequoia-octopus-librnp, rust-sequoia-sq, rust-sequoia-wot, rust-sqz, spoofdpi, and thunderbird), &lt;b&gt;Mageia&lt;/b&gt; (libalsa2, libmodplug, libsndfile, packages, perl-Catalyst-Plugin-Authentication, perl-CGI, perl-Convert-ASN1, perl-Crypt-DSA, perl-Crypt-JWT, perl-Crypt-OpenSSL-X509, perl-Crypt-PBKDF2, perl-CryptX, perl-Furl, perl-HTML-FormHandler, perl-HTTP-Body, perl-HTTP-Parser-XS, perl-HTTP-Tiny, perl-libnet, perl-MIME-tools, perl-Net-IDN-Encode, perl-Plack, perl-Spreadsheet-XLSX, perl-SQL-Abstract, perl-Starlet, perl-Starman, python-lastversion, Sereal-Decoder, and xfsprogs), &lt;b&gt;SUSE&lt;/b&gt; (ansible-core, apache-commons-codec, AppStream, appstream, bcel, bind, binutils, chromedriver, chromium, chromium, gn, crubit, cifs-utils, containerd, cpp13, cpp15, cyrus-imapd, cyrus-sasl, dpdk, efivar, emacs, etcd, evolution, fetchmail, firefox, flatpak, freeipmi, gcc13, gcc16, ghostscript, gimp, git, gnome-shell, gnutls, google-osconfig-agent, govulncheck-vulndb, grafana, GraphicsMagick, guava, hauler, ImageMagick, jline3, jsch, kernel, krb5, libass, libfontenc, libpng16, libreoffice, librsvg, libslirp, libsolv, libzypp, zypper, libsoup, libx11, libxml2, libxpm, libyang, mbedtls, mtools, nfs-utils, nodejs24, open-iscsi, openCryptoki, openjph, openvpn, packagekit, patch, perl-IO-Socket-SSL, perl-io-socket-ssl, perl-Net-DNS, perl-net-dns, perl-net-server, pgvector, policycoreutils, postgresql, postgresql18, postgresql14, postgresql15, postgresql16, postgresql17, psqlodbc, python-dnspython, python-GitPython, python-gitpython, python-hpack, python-jwcrypto, python-mocket, python-oauthlib, python-pillow, python-pyasn1, python-pymongo, python-setuptools, python-soupsieve, python-sqlparse, python-twisted, python-urllib3_1, python-uv, python310, python313-Django4, python313-pybars3, rabbitmq-server, rclone, re2c, rpcbind, rsyslog, salt, sccache, sdbootutil, skopeo, speex, sqlite3, sqlmap, squid, sssd, strongswan, stunnel, swtpm, velociraptor, vsftpd, wicked, wpa_supplicant, xwayland, zbar, zchunk, and zvbi), and &lt;b&gt;Ubuntu&lt;/b&gt; (apache2, clamav, corosync, cron, cups, djvulibre, dojo, imagemagick, jq, kernel, libapache2-mod-auth-mellon, libnet-dns-perl, libnfs, libsamplerate, libtasn1-6, libupnp, libwmf, libxi, libxstream-java, libzstd, linux, linux-aws, linux-aws-5.15, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-5.15, linux-gcp-fips, linux-gke, linux-gkeop, linux-hwe-5.15, linux-ibm, linux-ibm-5.15, linux-kvm, linux-lowlatency, linux-lowlatency-hwe-5.15, linux-nvidia-tegra, linux-oracle, linux-oracle-5.15, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-azure-fips, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-raspi, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-6.8, linux-aws-fips, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-ibm, linux-ibm-6.8, linux-oracle, linux-oracle-6.8, linux, linux-aws, linux-aws-7.0, linux-azure, linux-azure-fde, linux-azure-fde-7.0, linux-gcp, linux-gcp-7.0, linux-gke, linux-ibm, linux-oem-7.0, linux-oracle-7.0, linux, linux-aws, linux-aws-fips, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux-azure-fde, linux-lowlatency, linux-nvidia, linux-nvidia, linux-nvidia-7.0, linux-nvidia-bos, linux-nvidia, linux-nvidia-lowlatency, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, mbedtls, nextcloud-desktop, openvpn, paramiko, patch, php-horde-gollem, putty, rsyslog, strongswan, telegram-desktop, udisks2, and xrdp).
+</description>
+			<pubDate>Fri, 11 Dec 2026 14:06:15 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Thursday</title>
+			<link>https://lwn.net/Articles/1112853/</link>
+			<guid>https://lwn.net/Articles/1112853/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), &lt;b&gt;Debian&lt;/b&gt; (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), &lt;b&gt;Fedora&lt;/b&gt; (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), &lt;b&gt;Mageia&lt;/b&gt; (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), &lt;b&gt;Slackware&lt;/b&gt; (httpd), &lt;b&gt;SUSE&lt;/b&gt; (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brotlipy, python-scp, systemd, and zchunk), and &lt;b&gt;Ubuntu&lt;/b&gt; (barbican, cups, dcmtk, expat, freecad, glance, graphicsmagick, haproxy, icinga2, jbig2dec, knot-resolver, lasso, libdata-entropy-perl, libheif, libmodbus, libx11, libxi, libzypp, lrzip, mesa, mono, mpg123, nagvis, node-babel7, node-tar, nova, openvswitch, php-horde-kronolith, policykit-1, pure-ftpd, python-asyncssh, python-httplib2, sqlalchemy, sudo, taglib, and tar).
+</description>
+			<pubDate>Thu, 10 Dec 2026 14:17:13 +0000</pubDate>
+		</item>
+		<item>
+			<title>Hardening system-call dispatch</title>
+			<link>https://lwn.net/Articles/1110591/</link>
+			<guid>https://lwn.net/Articles/1110591/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>Much of the work the kernel does is in response to system calls, each of
+which is identified by a unique number.  When the kernel receives a
+system-call request, it must map that number to a specific function to call
+within the kernel.  This dispatch operation, clearly, must be carefully
+done; if dispatch goes off the rails, the integrity and security of the
+system will be lost in the ensuing wreckage.  So it is not surprising that
+attackers often focus on system-call dispatch as a way to compromise a
+system.  Much work has been done to harden this part of the kernel over the
+years; &lt;a href="https://lwn.net/ml/all/20261102112549.714541309@infradead.org"&gt;this
+early-November patch series&lt;/a&gt; from Peter Zijlstra is a set of small
+changes that aims to increase the security of this crucial kernel
+operation.
+</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Asymmetric cryptography is feeling the squeeze</title>
+			<link>https://lwn.net/Articles/1110270/</link>
+			<guid>https://lwn.net/Articles/1110270/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+Asymmetric cryptography depends on having problems that are easy to solve if some
+private information is known, and hard to solve otherwise. What exactly "easy" and
+"hard" mean in this context may need some rethinking, however, following recent
+mathematical discoveries.
+Integer factorization (which
+&lt;a href="https://en.wikipedia.org/wiki/RSA_cryptosystem"&gt;
+RSA&lt;/a&gt; encryption relies on)
+&lt;a href="https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000015&amp;version=1"&gt;
+has been discovered to be easier&lt;/a&gt; than previously thought.
+Researchers from
+the Max Planck Institute for Security and Privacy and Ruhr University Bochum
+may have also figured out how to
+&lt;a href="https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/refs/heads/main/subexponential-ecdl.pdf"&gt;
+solve the discrete-logarithm problem&lt;/a&gt; (which
+&lt;a href="https://en.wikipedia.org/wiki/Elliptic-curve_cryptography"&gt;
+elliptic-curve cryptography&lt;/a&gt; relies on)
+in sub-exponential time on a classical computer.
+Researchers from
+&lt;a href="https://www.zju.edu.cn/english/"&gt;
+Zhejiang University&lt;/a&gt; then refined that algorithm to
+&lt;a href="https://eprint.iacr.org/2026/3020.pdf"&gt;operate deterministically&lt;/a&gt;.
+Finally, a
+&lt;a href="https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"&gt;
+separate advance&lt;/a&gt; may
+&lt;a href="https://cirg.org/statements/1/"&gt;
+expose theoretical flaws&lt;/a&gt; in the most common &lt;a href="https://lwn.net/Articles/973231/"&gt;post-quantum
+lattice-based encryption&lt;/a&gt;.
+None of these discoveries pose
+practical risks to existing cryptosystems, but they do show that simply
+increasing key sizes will not be enough to keep cryptography safe in the long term.
+&lt;/p&gt;
+</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>LWN.net Weekly Edition for December 3, 2026</title>
+			<link>https://lwn.net/Articles/1108400/</link>
+			<guid>https://lwn.net/Articles/1108400/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Inside this week's LWN.net Weekly Edition:
+        &lt;p&gt;
+        &lt;ul&gt;
+&lt;li&gt; &lt;a href="https://lwn.net/Articles/1108400/"&gt;Front&lt;/a&gt;: Asymmetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed.
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1108402/"&gt;Briefs&lt;/a&gt;: PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ...
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1108403/"&gt;Announcements&lt;/a&gt;: Newsletters, conferences, security updates, patches, and more.
+            &lt;/ul&gt;
+
+        </description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>DNF4 and modularity slated to go away in Fedora 46</title>
+			<link>https://lwn.net/Articles/1108358/</link>
+			<guid>https://lwn.net/Articles/1108358/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;The Fedora Project &lt;a href="https://lwn.net/Articles/969640/"&gt;switched to
+DNF5&lt;/a&gt;, a &lt;span class="nobreak"&gt;C++&lt;/span&gt; rewrite of the &lt;a
+href="https://docs.fedoraproject.org/en-US/quick-docs/dnf/"&gt;DNF package
+manager&lt;/a&gt;, with the &lt;a
+href="https://fedoramagazine.org/announcing-fedora-linux-41/"&gt;Fedora&amp;#160;41&lt;/a&gt;
+release in October&amp;#160;2024. However, remnants of the legacy DNF4 stack remain
+in the distribution as well as throughout the tooling used to build and release
+Fedora Linux. This will require more planning and porting work before the DNF4
+components are removed for good. After a few weeks of deliberation and
+discussion, the &lt;a href="https://docs.fedoraproject.org/en-US/fesco/"&gt;Fedora
+Engineering Steering Committee (FESCo)&lt;/a&gt; has &lt;a
+href="https://forge.fedoraproject.org/fesco/tickets/issues/3702#issuecomment-1378786"&gt;given
+the green light&lt;/a&gt; to move forward with a &lt;a
+href="https://fedoraproject.org/wiki/Changes/RemoveModularityAndDNF4Support"&gt;change
+proposal&lt;/a&gt; to finally remove the legacy DNF4 software stack as well as the
+support for the &lt;a
+href="https://fedoraproject.org/wiki/FAQ/Glossary#Fedora_Modularity"&gt;modularity initiative&lt;/a&gt;
+that allowed multiple components with different lifecycles.&lt;/p&gt;
+</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Bringing the Agama installer to openSUSE Tumbleweed</title>
+			<link>https://lwn.net/Articles/1107830/</link>
+			<guid>https://lwn.net/Articles/1107830/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;The &lt;a href="https://opensuse.org/"&gt;openSUSE Project&lt;/a&gt; has been working on
+the &lt;a href="https://agama-project.github.io/"&gt;Agama installer&lt;/a&gt; for four
+years; it was the default installer for &lt;a
+href="https://lwn.net/Articles/1019688/"&gt;openSUSE&amp;#160;Leap&amp;#160;16.0&lt;/a&gt; when
+it was released in 2025, and has been adopted by other openSUSE flavors as
+well. Now the project is gearing up to go all-in on Agama for &lt;a
+href="https://get.opensuse.org/tumbleweed/"&gt;Tumbleweed&lt;/a&gt;, the rolling-release
+edition that is meant to be where updates and new features land first. Even so,
+the community has concerns about losing some of &lt;a
+href="https://yast.opensuse.org/"&gt;YaST's&lt;/a&gt; legacy functionality and
+the impact on installing Tumbleweed on systems that have less RAM.&lt;/p&gt;
+</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Added indirection allows for larger BPF programs</title>
+			<link>https://lwn.net/Articles/1106537/</link>
+			<guid>https://lwn.net/Articles/1106537/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+The BPF verifier has historically worked by tracing every possible path of
+execution through a program, checking, at each instruction, that various safety
+properties hold. This works, but it can result in an exponential increase in the
+number of states that need checking in programs with complicated control-flow.
+Alexei Starovoitov, one of the kernel's core BPF maintainers, has shared
+&lt;a href="https://lwn.net/ml/all/20261105204513.2230344-1-alexei.starovoitov@gmail.com/"&gt;
+a patch set&lt;/a&gt; that substantially reworks how the verifier tracks states, in
+order to reduce the size of that exponential explosion.
+&lt;/p&gt;
+</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Tainting (or not) on manual driver binding</title>
+			<link>https://lwn.net/Articles/1103714/</link>
+			<guid>https://lwn.net/Articles/1103714/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>&lt;a href="https://lwn.net/Articles/1101211/"&gt;Early in the 7.4 merge window&lt;/a&gt;, Greg
+Kroah-Hartman applied a &lt;a
+href="https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=fcbfaffee51a452cc8efcbaa3b88ec4595678424"&gt;patch&lt;/a&gt;
+that caused the kernel to be marked as tainted whenever user space manually
+binds or unbinds a device driver to a device.  This change was meant to be
+a defense against a flood of spurious bug reports generated by fuzzers, but
+it also turned out to get in the way of some real use cases.  After some
+discussion, the patch has been reverted, but this situation hints at an
+area where better kernel interfaces are needed.
+</description>
+			<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Wednesday</title>
+			<link>https://lwn.net/Articles/1112672/</link>
+			<guid>https://lwn.net/Articles/1112672/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), &lt;b&gt;Fedora&lt;/b&gt; (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, jfrog-cli, kdelibs, kdelibs3, libcupsfilters, libppd, libreoffice, libtevent, lprint, netatalk, nodejs22, nodejs26, open-vm-tools, pappl, pappl-retrofit, paps, perl-JSON-PP, perl-Net-CUPS, plasma-print-manager, printer-driver-brlaser, prosody, ptouch-driver, python-aiohttp, python-cups, python-pycryptodomex, python-pysequoia, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-sequoia-keystore-server, rust-sequoia-policy-config, rust-sequoia-sop, rust-sequoia-sqv, samba, scribus, splix, sstp-client, sudo-rs, system-config-printer, unrealircd, wine, x2goclient, and xpdf), &lt;b&gt;Oracle&lt;/b&gt; (bind, gcc, glib2, haproxy, iscsi-initiator-utils, json-glib, kernel, mstflint, openssl, osbuild-composer, qt5-qtbase, spice, tigervnc, valkey, and zstd), &lt;b&gt;Slackware&lt;/b&gt; (cups, mozilla-firefox, and mozilla-thunderbird), &lt;b&gt;SUSE&lt;/b&gt; (alloy, alsa, amazon-ecs-init, axis, binutils, cockpit, cosign, cpp14, crun, curl, cyrus-sasl, diffutils, distribution-registry, dpdk, efivar, emacs, expat, fetchmail, fltk, freeipmi, fuse-overlayfs, gcc13, gcc14, gcc7, ggml-devel, gnutls, google-osconfig-agent, gpsd, guava, kernel, kernel-devel, krb5, krb5-mini, lemon, libgit2, libmodplug, libpff-devel-20261030, libphdi-devel-20260902, libQt6WebSockets6, libslirp, libsolv, libzypp, zypper, libsoup2, libXtst, openssh, openvpn, parted, patch, perl-DBI, perl-HTTP-Headers-ActionPack, perl-Text-CSV_XS, perl-text-csv_xs, perl-YAML, pgvector, phodav, poppler, postgresql16, postgresql17, postgresql18, python-anyio, python-dnspython, python-M2Crypto, python-m2crypto, python-oauthlib, python-Pillow, python-pyasn1, python-scp, python-tornado6, python-urllib3_1, python3, python313, python3-dulwich, rpcbind, rustup, sqlite3, squid, sssd, strongswan, systemd, tomcat, tomcat10, tomcat11, unbound, velociraptor, vexctl, virtiofsd, vsftpd, and wpa_supplicant), and &lt;b&gt;Ubuntu&lt;/b&gt; (389-ds-base, ansible, botan1.10, calibre, clamav, condor, crmsh, dbus, docker.io, drupal7, edk2, exempi, gdcm, glib2.0, glibc, gpsd, gst-plugins-bad1.0, gst-plugins-base1.0, gst-plugins-ugly1.0, guile-2.0, gvfs, heimdal, hsqldb1.8.0, icu, jasper, keystone, kitty, libapache2-mod-auth-openidc, libav, libreswan, libsndfile, libsodium, libvirt, libvisio, libvorbis, libvpx, libxpm, libxvmc, manila, mrxvt, nautilus, open-build-service, open-iscsi, openssh, orthanc, php-horde-trean, php8.5, popt, potrace, proftpd-dfsg, prosody, pymongo, python-html-sanitizer, rdesktop, redmine, rust-sudo-rs, rxvt, salt, sssd, suricata, swftools, syslog-ng, tcpdump, tightvnc, tinyxml2, twisted, undertow, and zziplib).
+</description>
+			<pubDate>Wed, 09 Dec 2026 14:31:53 +0000</pubDate>
+		</item>
+		<item>
+			<title>Firefox 162.0 released</title>
+			<link>https://lwn.net/Articles/1112323/</link>
+			<guid>https://lwn.net/Articles/1112323/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+&lt;a href="https://www.firefox.com/en-US/firefox/162.0/releasenotes/"&gt;Version 162.0&lt;/a&gt; of the Firefox web browser has been released, along with
+&lt;a href="https://www.firefox.com/firefox/153.9.0/releasenotes/"&gt;corresponding&lt;/a&gt; ESR
+&lt;a href="https://www.firefox.com/firefox/115.47.0/releasenotes/"&gt;versions&lt;/a&gt;. Interesting changes include the ability to support streaming uploads, declarative push notifications, and the &lt;tt&gt;--start-maximized&lt;/tt&gt; command-line flag, which does what it sounds like it does. Copying the current tab's URL via keyboard shortcut will now automatically strip tracking parameters, as well.
+&lt;/p&gt;</description>
+			<pubDate>Tue, 08 Dec 2026 19:13:12 +0000</pubDate>
+		</item>
+		<item>
+			<title>Bluefin "Dakotaraptor" beta release</title>
+			<link>https://lwn.net/Articles/1112290/</link>
+			<guid>https://lwn.net/Articles/1112290/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>LWN &lt;a href="https://lwn.net/Articles/954059/"&gt;looked at the Bluefin distribution&lt;/a&gt;
+three years ago; since then, the project has decided to drop the Fedora
+base and build its distribution from scratch.  The result has now been &lt;a
+href="https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/"&gt;released
+in beta form&lt;/a&gt;:
+&lt;p&gt;
+&lt;blockquote class="bq"&gt;
+	We believe we can deliver a high-quality desktop using standard
+	Apache and CNCF projects without the need for intermediary legacy
+	distribution tooling. Bluefin should be able to stand on its own
+	feet and push the edge of modern desktop Linux. In order to do this
+	we must use the best tools.
+&lt;/blockquote&gt;</description>
+			<pubDate>Tue, 08 Dec 2026 14:59:35 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Tuesday</title>
+			<link>https://lwn.net/Articles/1112286/</link>
+			<guid>https://lwn.net/Articles/1112286/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (firefox, glib2, haproxy, ipa, iscsi-initiator-utils, mariadb:10.11, mariadb:11.8, nodejs:22, qt5-qtbase, spice, thunderbird, tigervnc, and zstd), &lt;b&gt;Debian&lt;/b&gt; (aegisub, corosync-qdevice, libcgi-pm-perl, strongswan, and wpa), &lt;b&gt;Fedora&lt;/b&gt; (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, kdelibs, kdelibs3, kernel, libcupsfilters, libppd, libreoffice, libtalloc, libtevent, lprint, netatalk, pappl, pappl-retrofit, paps, perl-CGI-PSGI, perl-Data-Dump, perl-Net-CUPS, pgadmin4, plasma-print-manager, printer-driver-brlaser, ptouch-driver, python-cups, python-jupytext, qpdfview, qt5-qtbase, qt6-qtbase, remmina, rust-openpgp-cert-d, samba, scribus, splix, system-config-printer, tigervnc, wine, x2goclient, and xpdf), &lt;b&gt;Mageia&lt;/b&gt; (ark, samba, screen, and xdg-desktop-portal), &lt;b&gt;Slackware&lt;/b&gt; (wpa_supplicant), and &lt;b&gt;Ubuntu&lt;/b&gt; (7zip, apache-log4j1.2, batik, binutils, bluez, bouncycastle, cinder, cpp-httplib, cracklib2, dbus, designate, dnspython, dompurify.js, eog, epiphany-browser, erlang, evolution-data-server, exim4, expat, faad2, fastnetmon, firejail, flex, fort-validator, freeradius, fuse, gdisk, gdm3, git-lfs, gnuplot5, golang-go.crypto, gosa, gsoap, harfbuzz, horizon, http-parser, imagemagick, jetty8, kdenlive, krb5, krita, leptonlib, libapache2-mod-perl2, libarchive, libbson-xs-perl, libcpanel-json-xs-perl, libdbi-perl, libextractor, libgsf, libmtp, libphp-adodb, libplist, libpodofo, libraw, libsdl2, libsdl2-image, libu2f-host, libvncserver, lrzsz, mysql-8.0, mysql-8.4, mysql-9.7, nagios3, ncurses, net-tools, neutron, nfs-utils, node-dompurify, nss, okular, openjpeg2, opensc, pam-mysql, pandoc, parted, pcre2, php-horde, php-horde-core, php-horde-text-filter, php-mongodb, php-phpseclib3, php-twig, phpbb3, phpseclib, poetry, poppler, postfixadmin, postgresql-14, postgresql-16, postgresql-18, python-ansi2html, python-authlib, python-pymysql, python3.10, qtbase-opensource-src, qt6-base, qt6-5compat, rdflib, resiprocate, ruby-graphql, ruby-mini-magick, scrollz, shadow, shibboleth-sp2, slurm-llnl, smarty3, sogo, spice-vdagent, sslh, swift, sympa, systemd, transfig, transmission, trapperkeeper-authorization-clojure, tryton-server, upx-ucl, usbmuxd, varnish, viewvc, waitress, wolfssl, wpa, zfs-linux, and zlib).
+</description>
+			<pubDate>Tue, 08 Dec 2026 14:28:19 +0000</pubDate>
+		</item>
+	</channel>
+</rss>
