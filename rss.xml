@@ -1,0 +1,352 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+	<channel>
+		<title>LWN.net</title>
+		<link>https://lwn.net</link>
+		<description> LWN.net is a comprehensive source of news and opinions from
+        and about the Linux community.  This is the main LWN.net feed,
+        listing all articles which are posted to the site front page.
+</description>
+		<language>en-us</language>
+		<pubDate>Sat, 19 Dec 2026 16:56:29 +0000</pubDate>
+		<lastBuildDate>Sat, 19 Dec 2026 16:56:29 +0000</lastBuildDate>
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<webMaster>lwn@lwn.net</webMaster>
+		<ns0:link href="https://zhangyoufu.github.io/lwn/rss.rdf" rel="self" type="application/rss+xml" />
+		<ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+		<item>
+			<title>Nocera: BlueZ news 2026</title>
+			<link>https://lwn.net/Articles/1115151/</link>
+			<guid>https://lwn.net/Articles/1115151/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Bastien Nocera has written a &lt;a
+href="https://www.hadess.net/2026/11/bluez-news-2026.html"&gt;blog post&lt;/a&gt; about
+some of the things he's been working on for the &lt;a
+href="https://bluez.github.io/"&gt;BlueZ&lt;/a&gt; Linux Bluetooth stack, as well as
+what's next. He notes the trouble the project has had with the old .org domain
+for the BlueZ project, working to move to the &lt;a
+href="https://mesonbuild.com/"&gt;Meson build system&lt;/a&gt;, documentation
+improvements, and looking to integrate Rust code. He also hopes to expand the
+"&lt;q&gt;inner maintainer circle&lt;/q&gt;" of the project:&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;If your company is a member of the Bluetooth SIG and you have a vested
+interest in bluez, make yourself known on the &lt;a
+href="https://join.slack.com/t/bluezorg/shared_invite/zt-opurnyz7-QbHRp5mxxezDcQSQrHFybw"&gt;BlueZ
+Slack&lt;/a&gt;. We're also looking to start a separate meeting and discussion channel
+on that same Slack space for core contributors from the community regardless of
+company affiliation or employment status.&lt;/p&gt;
+
+&lt;p&gt;The second one would be to try and modernise our development practices. We've
+had a lot of problems either getting contributions in the first place (setting
+up git-send-email is a bit of a chore, especially if you thought the project's
+presence on GitHub meant you could contribute there) or following-up past the
+first patch submission. It's not uncommon for maintainers to clean up
+contributions before integrating them, but the e-mail review queue makes it more
+difficult to resurface interesting contributions that just need a tiny push
+versus patchsets that require extensive work.&lt;/p&gt;
+
+&lt;p&gt;It's not impossible that we switch bluez (just the user-space side) to a
+forge, likely GitHub because of our use of its security advisory handling. We
+might be able to switch to &lt;a
+href="https://gitlab.freedesktop.org/"&gt;Freedesktop.org's gitlab instance&lt;/a&gt;,
+bringing us closer to related projects like PipeWire, but we would need a
+long-term sponsor for the CI pipeline machines, so don't hesitate to reach out
+if it's something your company would be interested in providing.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Fri, 18 Dec 2026 19:36:24 +0000</pubDate>
+		</item>
+		<item>
+			<title>Linux Mint 27 released</title>
+			<link>https://lwn.net/Articles/1115134/</link>
+			<guid>https://lwn.net/Articles/1115134/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://blog.linuxmint.com/?p=5131"&gt;Linux Mint 27&lt;/a&gt; ("Adrien") has
+been released. This is a long-term-support release that will be updated through
+2031. Notable changes include a new calendar application called "&lt;a
+href="https://github.com/xapp-project/clockenstein#clockenstein"&gt;Clockenstein&lt;/a&gt;",
+a number of new tools for system administration, resurrection of hibernation
+mode, the Cinnamon&amp;#160;6.8 desktop, and more. See the "&lt;a
+href="https://www.linuxmint.com/rel_adrien_whatsnew.php"&gt;New features&lt;/a&gt;"
+article for more on this release.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Fri, 18 Dec 2026 14:35:11 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Friday</title>
+			<link>https://lwn.net/Articles/1115133/</link>
+			<guid>https://lwn.net/Articles/1115133/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), &lt;b&gt;Debian&lt;/b&gt; (dropbear, libtomcrypt, php8.2, and php8.4), &lt;b&gt;Fedora&lt;/b&gt; (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, python3.15, rust-serde_json, shadow-utils, sudo, and valkey), &lt;b&gt;Slackware&lt;/b&gt; (php), &lt;b&gt;SUSE&lt;/b&gt; (acl, attr, aliyun-cli, alloy, amazon-ecs-init, apache-commons-codec, apache2, AppStream, bcel, bind, binutils, busybox, c-ares, ccache, cifs-utils, clamav, container-suseconnect, containerd, cosign, curl, cyrus-sasl, dhcp, diffutils, dnsdist, dnsmasq, dpdk, efivar, emacs, expat, fetchmail, ffmpeg-7, firefox, flatpak, fltk, freeipmi, frr, fuse-overlayfs, gcc13, gcc15, gcc16, gdm, ghostscript, git, glib-networking, gnome-shell, gnutls, go1.26, go1.27, google-extension-manager, google-guest-agent, google-osconfig-agent, govulncheck-vulndb, gpgme, gpsd, grub2, guava, helm, hivex, ImageMagick, iperf, jline3, jsch, kernel, krb5, libass, libblockdev, libfontenc, libgit2, libgpg-error, libheif, libical, libimobiledevice, libjxl, libmodplug, libnfs, libpng16, librelp, libselinux, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libX11, libXfont2, libxml2, libXpm, libyang, mtools, net-snmp, nfs-utils, nodejs24, ntfs-3g_ntfsprogs, nvidia-open-driver-G06-signed, openCryptoki, openexr, openjph, openssh, openssl-3, openvpn, p11-kit, PackageKit, parted, patch, perl-Convert-ASN1, perl-DBI, perl-IO-Socket-SSL, perl-Text-CSV_XS, pgvector, policycoreutils, poppler, postgresql, postgresql18, postgresql-jdbc, postgresql14, postgresql15, postgresql16, postgresql17, protoc-gen-go-grpc, python-aiohttp, python-anyio, python-certifi, python-configobj, python-dnspython, python-GitPython, python-hpack, python-httplib2, python-httpx, python-jwcrypto, python-M2Crypto, python-mocket, python-oauthlib, python-Pillow, python-pyasn1, python-ruff, python-scp, python-soupsieve, python-sqlparse, python-tornado6, python-Twisted, python-urllib3_1, python-uv, rabbitmq-server, raptor, re2c, rpcbind, rpm, rust-keylime, rustup, sccache, sdbootutil, shadow, skopeo, speex, sqlite3, squid, sssd, strongswan, stunnel, sudo, swtpm, tomcat, tomcat10, tomcat11, tree-sitter, unbound, valkey, velociraptor, vexctl, virtiofsd, vsftpd, webkit2gtk3, wireshark, wpa_supplicant, xmlgraphics-fop, xmlgraphics-batik, xmlgraphics-commons, apache-pdfbox, apache-pdfbox-jbig2, xrdp, xwayland, zbar, zchunk, zstd, and zvbi), and &lt;b&gt;Ubuntu&lt;/b&gt; (curl, dotnet10, dotnet11, game-music-emu, gnuchess, ldb, node-cookie-signature, nvi, openexr, perl, python-muranoclient, python-pylxd, python-rtslib-fb, qt6-base, qtbase-opensource-src, samba, and talloc).
+</description>
+			<pubDate>Fri, 18 Dec 2026 14:20:01 +0000</pubDate>
+		</item>
+		<item>
+			<title>Systemd v263 released</title>
+			<link>https://lwn.net/Articles/1114741/</link>
+			<guid>https://lwn.net/Articles/1114741/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;a href="https://github.com/systemd/systemd/releases/tag/v263"&gt;Systemd v263&lt;/a&gt;
+has been released. Noteworthy new features include the addition of a pseudo-TTY
+broker, ability to restrict display of boot menu items using UKI profiles with
+&lt;tt&gt;systemd-boot&lt;/tt&gt;, new metrics providers for &lt;tt&gt;systemd-report&lt;/tt&gt;, and
+much more. The release also includes a large number of feature removals
+and incompatible changes, as well as the announcement that inotify-backed device
+watch support will be removed in a future release. See the release notes for the 
+full list of changes.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Thu, 17 Dec 2026 15:53:34 +0000</pubDate>
+		</item>
+		<item>
+			<title>X.Org Xservers 26.1.0 released</title>
+			<link>https://lwn.net/Articles/1114733/</link>
+			<guid>https://lwn.net/Articles/1114733/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a
+href="https://lists.x.org/archives/xorg-announce/2026-December/003774.html"&gt;Version
+26.1.0&lt;/a&gt; of Xwayland, as well as &lt;a
+href="https://lists.x.org/archives/xorg-announce/2026-December/003775.html"&gt;version
+26.1.0&lt;/a&gt; of all of the non-Xwayland servers (Xorg, Xephyr, Xnest, Xvfb, Xwin,
+and Xquartz) have been released.&lt;/p&gt;
+
+&lt;p&gt;Some of the major features in the Xorg
+release&amp;mdash;mentioned in the &lt;a
+href="https://lists.x.org/archives/xorg/2026-August/062281.html"&gt;first release
+candidate announcement&lt;/a&gt; in August&amp;mdash;include addition of the DRM platform for BSD,
+multiple CRTC support, and many bug fixes. Notable &lt;a
+href="https://lists.x.org/archives/xorg/2026-August/062280.html"&gt;new features in
+Xwayland&lt;/a&gt; include defaulting to the output resolution in rootful fullscreen
+mode, support for the Wayland system-bell protocol, and more.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Thu, 17 Dec 2026 14:57:55 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Thursday</title>
+			<link>https://lwn.net/Articles/1114731/</link>
+			<guid>https://lwn.net/Articles/1114731/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (389-ds-base, cifs-utils, dbus, evince, expat, fontforge, freerdp, gnupg2, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, image-builder, iperf3, kernel, kernel-rt, libreswan, mod_md, mod_security, oci-delta, patch, podman, python-dns, redis:6, rpm, thunderbird, unbound, webkit2gtk3, and xorg-x11-server-Xwayland), &lt;b&gt;Debian&lt;/b&gt; (ark, kernel, puppetserver, samba, shadow, and strongswan), &lt;b&gt;Fedora&lt;/b&gt; (antiword, compat-gpgme124, dnf5, dnsdist, dokuwiki, httpd, libcdio, libtpms, mariadb-connector-c, NetworkManager-ssh, perl-Error, perl-libnet, polkit, python-soupsieve, python3-docs, python3.14, python3.15, and sgx-pccs), &lt;b&gt;Mageia&lt;/b&gt; (admesh, apache, curl, efivar, erlang, freerdp, gdal, libreoffice, mingw-dbus, openexr, packages, python-orjson, sbc, schismtracker, sqlite3, weechat, and xz), &lt;b&gt;Oracle&lt;/b&gt; (.NET 11.0, 389-ds-base, cockpit-appstream, emacs, expat, fontforge, freerdp, git-lfs, glib2, glibc, golang, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, httpd:2.4, iperf3, kernel, maven:3.8, mod_md, mod_security, patch, php:8.4, python-dns, redis:6, redis:7, rsyslog, thunderbird, and webkit2gtk3), &lt;b&gt;Red Hat&lt;/b&gt; (vim), &lt;b&gt;SUSE&lt;/b&gt; (amazon-ecs-init, apache2-mod_auth_mellon, c-ares, containerized-data-importer1.65, containerized-data-importer1.66, cyrus-sasl, dhcp, dnsmasq, expat, firefox, fluidsynth, gcc15, gegl, glib-networking, gpgme, gradle, gradle-bootstrap, grafana, headscale, helm, jfrog-cli, krb5, kubernetes, libgpg-error, libheif, libical, libmupdf28_6, libnetpbm-devel, librecad, librelp, libselinux, libsemanage, libsoup, libstoragemgmt, libtirpc, libvirt, libvisio, mariadb104, net-snmp, nm-configurator, nodejs22, openssh, packagekit, patool, perl-Data-Dump-Streamer, perl-Net-DNS, policycoreutils, poppler, postgresql14, postgresql15, protoc-gen-go-grpc, python-anyio, python-configobj, python-httpx, sdbootutil, sssd, tiff, util-linux, and zstd), and &lt;b&gt;Ubuntu&lt;/b&gt; (avahi, commons-text, deepdiff, elfutils, fast-cpp-csv-parser, fex, gdk-pixbuf, gstreamer1.0, jpeg-xl, kernel, libgd2, libgeotiff, libhtml-gumbo-perl, libpgobject-util-dbadmin-perl, libtoxcore, linux, linux-aws, linux-aws-5.4, linux-aws-fips, linux-azure, linux-azure-5.4, linux-bluefield, linux-fips, linux-gcp, linux-gcp-5.4, linux-gcp-fips, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-iot, linux-kvm, linux-oracle, linux-oracle-5.4, linux-xilinx-zynqmp, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, lua-bitop, mawk, neatvnc, node-deep-extend, node-ejs, node-extend, node-getobject, node-growl, node-macaddress, node-mixin-deep, password-store, pkgconf, pydicom, pydrive2, python-idna, python-kafka, python-kdcproxy, python-keystonemiddleware, python-matrix-nio, python-pip, python-semver, python-sh, python-wcmatch, python3.12, recon-ng, redis, rmysql, rope, rrdtool, rsync, ruby-asciidoctor-include-ext, ruby-commonmarker, setuptools, shadow, sssd, tintin++, tomb, tomcat9, tomcat10, tomcat11, uglifyjs, and vim).
+</description>
+			<pubDate>Thu, 17 Dec 2026 14:07:47 +0000</pubDate>
+		</item>
+		<item>
+			<title>LWN.net Weekly Edition for December 10, 2026</title>
+			<link>https://lwn.net/Articles/1111140/</link>
+			<guid>https://lwn.net/Articles/1111140/</guid>
+			<dc:creator>jake</dc:creator>
+			<description>Inside this week's LWN.net Weekly Edition:
+        &lt;p&gt;
+        &lt;ul&gt;
+&lt;li&gt; &lt;a href="https://lwn.net/Articles/1111140/"&gt;Front&lt;/a&gt;: Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii.
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1111142/"&gt;Briefs&lt;/a&gt;: Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ...
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1111143/"&gt;Announcements&lt;/a&gt;: Newsletters, conferences, security updates, patches, and more.
+            &lt;/ul&gt;
+
+        </description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>A step toward scatterlist removal</title>
+			<link>https://lwn.net/Articles/1111121/</link>
+			<guid>https://lwn.net/Articles/1111121/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>In order to obtain reasonable performance, devices on a system must be able
+to perform &lt;span class="nobreak"&gt;I/O&lt;/span&gt; directly to and from system
+memory, without involving the CPU.  Controlling these DMA transfers
+requires a fair amount of infrastructure within the kernel.  One of the
+oldest pieces of this infrastructure is the "scatterlist", which describes
+an &lt;span class="nobreak"&gt;I/O&lt;/span&gt; transfer in the address spaces seen by
+both the CPU and the device in question.  Scatterlists have been showing
+their age for some time, and various parts of the kernel have been moving
+away from them.  &lt;a
+href="https://lwn.net/ml/all/20261201-dmabuf_shared_buf_v1_xe_rc5-v1-0-b672717c7fc9@nvidia.com"&gt;This
+patch series&lt;/a&gt; from Alistair Popple is an attempt to move the &lt;a
+href="https://docs.kernel.org/driver-api/dma-buf.html"&gt;dma-buf
+subsystem&lt;/a&gt; away from scatterlists, but it is meant to have wider
+applicability.
+</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>More debate around the hierarchical bandwidth server</title>
+			<link>https://lwn.net/Articles/1110599/</link>
+			<guid>https://lwn.net/Articles/1110599/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+The Linux kernel has supported realtime process scheduling since 1995,
+but it has not been easy to configure realtime processes correctly. The existing
+settings, while functional, make it possible to destabilize a system and add
+undue complexity to the scheduler code. The
+&lt;a href="https://lwn.net/Articles/1024757/"&gt;
+hierarchical constant bandwidth server&lt;/a&gt; is designed to address that problem.
+The patch series was posted by Yuri Andriaccio, although it contains work from
+Luca Abeni as well, and is now in its
+&lt;a href="https://lwn.net/ml/all/20261109163616.195264-1-yurand2000@gmail.com/"&gt;
+seventh revision&lt;/a&gt;. It has prompted a lengthy discussion about what the
+user-visible interface for the bandwidth server should look like. There is a
+tradeoff to make between precise control and intuitive clarity; the
+scheduling developers seem to have decided on the former.
+&lt;/p&gt;
+</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Publii: a headless CMS for static web sites</title>
+			<link>https://lwn.net/Articles/1109473/</link>
+			<guid>https://lwn.net/Articles/1109473/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://en.wikipedia.org/wiki/Static_site_generator"&gt;Static-site
+generators&lt;/a&gt; have long been popular with some bloggers and web-site
+administrators&amp;mdash;but some non-technical users have tended to prefer &lt;a
+href="https://wordpress.org/"&gt;WordPress&lt;/a&gt; and other content-management systems
+that offer WYSIWYG editors and push-button publishing. However, the constant
+stream of LLM-discovered security flaws makes static sites more attractive than
+ever. &lt;a href="https://getpublii.com/"&gt;Publii&lt;/a&gt;, a cross-platform desktop
+application that serves as a &lt;a
+href="https://en.wikipedia.org/wiki/Headless_content_management_system"&gt;headless
+content-management system&lt;/a&gt; (CMS), offers a compromise: a simple way to manage
+and publish sites without needing to secure a publicly accessible CMS. The &lt;a
+href="https://getpublii.com/blog/release-048.html"&gt;most recent feature
+release&lt;/a&gt; introduced live site previews, an improved WordPress importer, and
+the ability to work on multiple sites at once.&lt;/p&gt;
+</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Debian APT may obsolete some repository configurations in 2027</title>
+			<link>https://lwn.net/Articles/1108845/</link>
+			<guid>https://lwn.net/Articles/1108845/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;A &lt;a
+href="https://security-tracker.debian.org/tracker/CVE-2026-109518"&gt;critical
+security flaw&lt;/a&gt; (CVE-2026-109518) was recently discovered in Debian's &lt;a
+href="https://salsa.debian.org/apt-team/apt#apt"&gt;Advanced Package Tool&lt;/a&gt;
+(APT) that could have allowed the installation of an attacker-controlled
+package, resulting in remote-code execution. While that was &lt;a
+href="https://lwn.net/Articles/1105225/"&gt;quickly patched&lt;/a&gt;, the
+vulnerability has prompted APT maintainer, Julian Andres Klode, to
+start removing some of APT's support for "&lt;q&gt;legacy repository
+formats&lt;/q&gt;". He has &lt;a
+href="https://lwn.net/ml/all/av7_w0YhAlMjzbjL%40jak-t14-g3/"&gt;sent a
+notice&lt;/a&gt; to Debian's announcement list for developers stating that,
+beginning in&amp;#160;2027, support for some legacy formats may be removed from stable
+versions of Debian. As a result, Debian users&amp;mdash;and owners of Debian package
+repositories&amp;mdash;may need to make some changes to ensure that updates go
+smoothly.&lt;/p&gt;
+</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>A native API for Linux configuration: varlink + systemd</title>
+			<link>https://lwn.net/Articles/1107815/</link>
+			<guid>https://lwn.net/Articles/1107815/</guid>
+			<dc:creator>jake</dc:creator>
+			<description>At &lt;a
+href="https://events.linuxfoundation.org/open-source-summit-europe/"&gt;Open
+Source Summit Europe&lt;/a&gt; 2026, held in Prague, Czechia in October, Lennart
+Poettering gave a presentation on the &lt;a
+href="https://varlink.org/"&gt;varlink&lt;/a&gt; interprocess-communication
+mechanism and how systemd is using it to provide remote-access APIs for
+controlling Linux systems.  Varlink is fairly minimal, unlike &lt;a
+href="https://en.wikipedia.org/wiki/D-Bus"&gt;D-Bus&lt;/a&gt;, which
+is effectively being replaced in systemd; existing D-Bus functionality is
+being maintained, but new features are likely to be varlink-only.  Overall,
+he believes that more projects should be considering a move to varlink.
+</description>
+			<pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>A Gentle Introduction to Xenomai (Sigma Star)</title>
+			<link>https://lwn.net/Articles/1114418/</link>
+			<guid>https://lwn.net/Articles/1114418/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>The Sigma Star blog is carrying &lt;a
+href="https://sigma-star.at/blog/2026/12/xenomai-intro/"&gt;an article by
+Richard Weinberger&lt;/a&gt; about the Xenomai realtime system.
+&lt;p&gt;
+&lt;blockquote class="bq"&gt;
+	Xenomai doesn't try to make Linux a realtime kernel. It tames Linux
+	instead. From an application's point of view, it still feels like
+	programming for Linux.
+&lt;p&gt;
+	Xenomai places its own realtime kernel, called Cobalt, inside the
+	Linux kernel and lets it run side by side with Linux.
+&lt;p&gt;
+	Both kernels share the same hardware, so somebody has to decide who
+	gets to handle an interrupt first. That's the job of the interrupt
+	pipeline. It's what makes realtime happen on a Xenomai system.
+&lt;/blockquote&gt;</description>
+			<pubDate>Wed, 16 Dec 2026 15:07:32 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Wednesday</title>
+			<link>https://lwn.net/Articles/1114412/</link>
+			<guid>https://lwn.net/Articles/1114412/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), &lt;b&gt;Debian&lt;/b&gt; (bluez, linux-6.12, shadow, and wpa), &lt;b&gt;Fedora&lt;/b&gt; (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), &lt;b&gt;Oracle&lt;/b&gt; (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), &lt;b&gt;Red Hat&lt;/b&gt; (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), &lt;b&gt;Slackware&lt;/b&gt; (shadow), &lt;b&gt;SUSE&lt;/b&gt; (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, frr, gcc16, gdm, git, glib-networking, glibc, go1.26, go1.27, google-guest-agent, google-extension-manager, protoc-gen- go-grpc, protoc-gen-go, gpgme, grub2, gssproxy, helm, hivex, ImageMagick, krb5, libblockdev, libgpg-error, libical, libjxl, libraw, librelp, libsemanage, libslirp, libsolv, libzypp, zypper, libsoup, libtirpc, libXfont2, libxml2, libyang, net-snmp, nfs-utils, nginx, nodejs22, ongres-scram, ongres-stringprep, postgresql-jdbc, openCryptoki, openssl-3, patch, perl-Convert-ASN1, policycoreutils, poppler, postgresql-jdbc, python-configobj, python-dnspython, python-oauthlib, python-pyasn1, python-pymongo, python-ruff, python-scp, python-setuptools, raptor, rpm, samba, sccache, shadow, skopeo, sqlite3, sssd, sudo, thunderbird, tomcat10, tomcat11, tree-sitter, vexctl, and zstd), and &lt;b&gt;Ubuntu&lt;/b&gt; (axis, bzip2, dpkg, gdcm, hplip, libbpf, lua5.1, openrefine, pango1.0, patch, perl, python-certbot, sudo, unrar-nonfree, uriparser, varnish, wget, and xdg-dbus-proxy).
+</description>
+			<pubDate>Wed, 16 Dec 2026 13:59:48 +0000</pubDate>
+		</item>
+		<item>
+			<title>Kdenlive 26.12 released</title>
+			<link>https://lwn.net/Articles/1114207/</link>
+			<guid>https://lwn.net/Articles/1114207/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://kdenlive.org/news/releases/26.12.0/"&gt;Version 26.12&lt;/a&gt; of
+the &lt;a href="https://kdenlive.org/"&gt;Kdenlive&lt;/a&gt; video editor has been released.&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;Continuing the focus on stability, which has become a tradition in 2026, the
+team fixed 32 crashes and many bugs. This release comes with a lot of
+under-the-hood work, including code refactoring covering action management,
+project and file handling, audio processing, and monitor overlays as well as
+improvements to performance and resource usage optimizations. Special attention
+has been given to timeline reliability addressing many edge case scenarios in
+clip grouping, mixes, ripple editing, clip insertion, clip resizing, subtitles,
+and undo/redo. These all prevent incorrect clip positioning, broken group
+relationships, inconsistent mixes, and other issues when combining many timeline
+operations. Many new contributors joined in the recent months, thanks to
+everyone who made this release possible.&lt;/p&gt;
+
+&lt;p&gt;26.12.0 also contains fixes for two security issues that were reported and fixed
+by Acts 1631. These vulnerabilites were both happening when opening malicious
+project files, leading to possible data loss or arbitrary code execution.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;See the &lt;a
+href="https://kdenlive.org/news/releases/26.12.0/#full-changelog"&gt;changelog&lt;/a&gt;
+for a full summary of all that's new in this release.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Tue, 15 Dec 2026 19:11:27 +0000</pubDate>
+		</item>
+		<item>
+			<title>Local privilege escalation via AccountsService and shadow-utils</title>
+			<link>https://lwn.net/Articles/1114185/</link>
+			<guid>https://lwn.net/Articles/1114185/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Alejandro Colomar has &lt;a
+href="https://lists.sr.ht/~hallyn/shadow/%3CayEjuFdYT7j0_IQ_@devuan%3E"&gt;announced&lt;/a&gt;
+a local-privilege escalation (LPE) vulnerability in &lt;a
+href="https://github.com/shadow-maint/shadow#shadow-utils"&gt;shadow-utils&lt;/a&gt; when
+used with the &lt;a
+href="https://wiki.freedesktop.org/Software/AccountsService/"&gt;AccountsService&lt;/a&gt;
+D-Bus service.&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1,
+4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1.  Upgrade immediately if
+you're using AccountsService (quite likely, these days), and consider
+upgrading soon if you're not.&lt;/p&gt;
+
+&lt;p&gt;The bug that enables this LPE is decades old, so you can assume your
+version of shadow-utils is vulnerable.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+			<pubDate>Tue, 15 Dec 2026 14:56:23 +0000</pubDate>
+		</item>
+	</channel>
+</rss>
