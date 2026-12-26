@@ -1,0 +1,321 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+	<channel>
+		<title>LWN.net</title>
+		<link>https://lwn.net</link>
+		<description> LWN.net is a comprehensive source of news and opinions from
+        and about the Linux community.  This is the main LWN.net feed,
+        listing all articles which are posted to the site front page.
+</description>
+		<language>en-us</language>
+		<pubDate>Sat, 26 Dec 2026 12:17:30 +0000</pubDate>
+		<lastBuildDate>Sat, 26 Dec 2026 12:17:30 +0000</lastBuildDate>
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<webMaster>lwn@lwn.net</webMaster>
+		<ns0:link href="https://zhangyoufu.github.io/lwn/rss.rdf" rel="self" type="application/rss+xml" />
+		<ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+		<item>
+			<title>Ruby 4.1 released</title>
+			<link>https://lwn.net/Articles/1116502/</link>
+			<guid>https://lwn.net/Articles/1116502/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;As is customary, the &lt;a href="https://www.ruby-lang.org/en/"&gt;Ruby project&lt;/a&gt;
+has made its annual Christmas release. &lt;a
+href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"&gt;Version&amp;#160;4.1.0&lt;/a&gt;
+of Ruby is now available. Notable changes in this release include reduced memory
+usage, post-quantum cryptography (PQC) support, better parallel execution, and
+performance improvements for ZJIT, the just-in-time compiler that was introduced
+in Ruby&amp;#160;4.0 as the next generation of YJIT. See the &lt;a
+href="https://docs.ruby-lang.org/en/master/NEWS_md.html"&gt;&lt;tt&gt;NEWS&lt;/tt&gt;&lt;/a&gt; file
+for full details.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Fri, 25 Dec 2026 17:25:31 +0000</pubDate>
+		</item>
+		<item>
+			<title>Anacron backdoor discovered in Debian</title>
+			<link>https://lwn.net/Articles/1116500/</link>
+			<guid>https://lwn.net/Articles/1116500/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Charlie Schaezlein &lt;a
+href="https://lwn.net/ml/all/CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com/"&gt;reported&lt;/a&gt;
+a backdoor in &lt;tt&gt;anacron&lt;/tt&gt; in Debian packages, affecting versions 2.3-46
+through 2.3-53, that was &lt;a
+href="https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb?pow_referer=https%3A%2F%2Flwn.net%2F"&gt;added&lt;/a&gt;
+in December 2025 as a &lt;a
+href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956"&gt;bug
+fix&lt;/a&gt;. His announcement contains details on the backdoor and a Python script
+to check if &lt;tt&gt;anacron&lt;/tt&gt; is vulnerable.&lt;/p&gt;
+
+&lt;p&gt;There is an &lt;a
+href="https://launchpad.net/ubuntu/+source/anacron/2.3-50ubuntu1.1"&gt;updated
+package for Ubuntu&lt;/a&gt;, but no &lt;a
+href="https://www.debian.org/security/#DSAS"&gt;Debian Security Advisory&lt;/a&gt; (DSA)
+or updated package for Debian as of yet.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Fri, 25 Dec 2026 17:18:31 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Friday</title>
+			<link>https://lwn.net/Articles/1116495/</link>
+			<guid>https://lwn.net/Articles/1116495/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (c-ares), &lt;b&gt;Fedora&lt;/b&gt; (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), &lt;b&gt;Mageia&lt;/b&gt; (hivex), &lt;b&gt;SUSE&lt;/b&gt; (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and &lt;b&gt;Ubuntu&lt;/b&gt; (expat).
+</description>
+			<pubDate>Fri, 25 Dec 2026 14:24:02 +0000</pubDate>
+		</item>
+		<item>
+			<title>Rust version 1.101.0 released</title>
+			<link>https://lwn.net/Articles/1116414/</link>
+			<guid>https://lwn.net/Articles/1116414/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+The Rust project has &lt;a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/"&gt;announced&lt;/a&gt; version 1.101.0 of the language. Notable changes include 
+&lt;a href="https://rust-lang.github.io/rfcs//2412-optimize-attr.html"&gt;
+new annotations&lt;/a&gt; to change the compiler's optimization settings on a per-function basis and a new &lt;a href="https://doc.rust-lang.org/std/sync/struct.SyncView.html"&gt;&lt;tt&gt;SyncView&lt;/tt&gt;&lt;/a&gt; wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the &lt;tt&gt;cargo&lt;/tt&gt; build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.
+&lt;/p&gt;</description>
+			<pubDate>Thu, 24 Dec 2026 16:03:22 +0000</pubDate>
+		</item>
+		<item>
+			<title>GNU coreutils 9.13 released</title>
+			<link>https://lwn.net/Articles/1116407/</link>
+			<guid>https://lwn.net/Articles/1116407/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a
+href="https://lists.gnu.org/archive/html/info-gnu/2026-12/msg00009.html"&gt;Version
+9.13&lt;/a&gt; of GNU coreutils has been released with 450 commits by 25 people since
+the last release. Notable changes include performance improvements for several
+utilities, addition of a &lt;tt&gt;-q&lt;/tt&gt; (quiet) option for &lt;tt&gt;timeout&lt;/tt&gt;, the
+ability to save and restore speeds with &lt;tt&gt;stty -g&lt;/tt&gt;, and more. See the
+announcement for a full list of changes.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Thu, 24 Dec 2026 14:25:36 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Thursday</title>
+			<link>https://lwn.net/Articles/1116405/</link>
+			<guid>https://lwn.net/Articles/1116405/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), &lt;b&gt;Debian&lt;/b&gt; (haproxy, spip, sssd, and sudo), &lt;b&gt;Fedora&lt;/b&gt; (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c, nbdkit, NetworkManager-ssh, perl-Authen-WebAuthn, perl-Clone, perl-CryptX, pgadmin4, realmd, sstp-client, wasmedge, and wildmidi), &lt;b&gt;Mageia&lt;/b&gt; (libgsasl, patool, and unshield), &lt;b&gt;Oracle&lt;/b&gt; (container-tools:ol8, criu, glibc, grafana, grafana-pcp, grub2, gstreamer1, hplip, httpd:2.4, kernel, libtalloc, net-snmp, NetworkManager, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, nss, oci-delta, php, php8.4, php:7.4, php:8.2, php:8.3, redis, redis:6, samba, shadow-utils, speech-tools, sqlite, sssd, tuned, and valkey), &lt;b&gt;SUSE&lt;/b&gt; (cloud-init, ffmpeg-4, gpgme, hawk-apiserver, openssl-certs, perl, perl-Error, perl-File-Path, perl-MIME-Base32, perl-URI, perl-TimeDate, prometheus-ha_cluster_exporter, python-Markdown, python-python-multipart, python312, python39.SUSE_SLE-15-SP3_Update, and xen), and &lt;b&gt;Ubuntu&lt;/b&gt; (glibc, kernel, libheif, linux, linux-aws, linux-aws-hwe, linux-azure, linux-azure-4.15, linux-fips, linux-gcp, linux-gcp-4.15, linux-gcp-fips, linux-hwe, linux-kvm, linux-oracle, linux, linux-aws, linux-azure, linux-azure-6.8, linux-azure-fde, linux-azure-fde-6.8, linux-azure-fips, linux-gcp, linux-gcp-6.8, linux-gcp-fips, linux-gke, linux-gkeop, linux-lowlatency, linux-nvidia, linux-nvidia-lowlatency, linux-oracle-6.8, linux, linux-aws, linux-fips, linux-kvm, linux-lts-xenial, linux, linux-aws-5.4, linux-aws-fips, linux-azure-5.4, linux-bluefield, linux-gcp, linux-gcp-fips, linux-iot, linux-oracle-5.4, linux-raspi-5.4, linux-xilinx-zynqmp, linux, linux-aws-fips, linux-azure, linux-azure-5.15, linux-azure-fips, linux-fips, linux-gcp, linux-gcp-fips, linux-gkeop, linux-ibm, linux-ibm-5.15, linux-lowlatency-hwe-5.15, linux-nvidia, linux-oracle, linux-oracle-5.15, linux, linux-azure, linux-gcp, linux-gcp-7.0, linux-gke, linux-oem-7.0, linux-oracle-7.0, linux, linux-gcp, linux-oem-7.3, linux-aws, linux-azure, linux-fips, linux-gcp-5.4, linux-hwe-5.4, linux-ibm, linux-ibm-5.4, linux-kvm, linux-oracle, linux-raspi, linux-aws, linux-azure-fde, linux-gke, linux-kvm, linux-lowlatency, linux-aws-5.15, linux-gcp-5.15, linux-hwe-5.15, linux-aws-6.8, linux-aws-fips, linux-fips, linux-ibm, linux-ibm-6.8, linux-oracle, linux-aws-fips, linux-azure, linux-azure-fips, linux-azure-7.0, linux-azure-fde, linux-azure-fde-7.0, linux-ibm, linux-azure-fde-5.15, linux-intel-iot-realtime, linux-realtime, linux-azure-fips, linux-hwe-6.8, linux-lowlatency-hwe-6.8, linux-hwe-7.0, linux-nvidia, linux-nvidia-7.0, linux-nvidia-6.8, linux-nvidia-tegra, linux-nvidia-tegra, linux-nvidia-tegra-5.15, linux-nvidia-tegra-igx, linux-oracle, linux-vmware, linux-raspi, linux-realtime, linux-realtime-6.8, linux-vmware, linux-xilinx, linux-xilinx-zynqmp, and php7.0, php7.2, php7.4).
+</description>
+			<pubDate>Thu, 24 Dec 2026 14:03:54 +0000</pubDate>
+		</item>
+		<item>
+			<title>LWN.net Weekly Edition for December 17, 2026</title>
+			<link>https://lwn.net/Articles/1112856/</link>
+			<guid>https://lwn.net/Articles/1112856/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>Inside this week's LWN.net Weekly Edition:
+        &lt;p&gt;
+        &lt;ul&gt;
+&lt;li&gt; &lt;a href="https://lwn.net/Articles/1112856/"&gt;Front&lt;/a&gt;: openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems.
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1112858/"&gt;Briefs&lt;/a&gt;: shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ...
+            &lt;li&gt; &lt;a href="https://lwn.net/Articles/1112859/"&gt;Announcements&lt;/a&gt;: Newsletters, conferences, security updates, patches, and more.
+            &lt;/ul&gt;
+
+        </description>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>openSUSE governance referendum 2026</title>
+			<link>https://lwn.net/Articles/1112708/</link>
+			<guid>https://lwn.net/Articles/1112708/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;The openSUSE Project has largely retained the same governance model since its
+&lt;a href="https://en.opensuse.org/openSUSE:Guiding_principles"&gt;guiding
+principles&lt;/a&gt; were &lt;a
+href="https://news.opensuse.org/2007/11/08/opensuse-guiding-principles-take-effect/"&gt;adopted&lt;/a&gt;
+in 2007, even as the sponsor company behind the project has changed hands
+several times. Now, however, the &lt;a
+href="https://en.opensuse.org/openSUSE:Members"&gt;project's membership&lt;/a&gt; is
+voting on &lt;a
+href="https://github.com/openSUSE/opensuse-project-documents/blob/62a24658fcbc0e5ae6eaea84a3e2af622834932d/proposals/2026/governance.md"&gt;a
+governance proposal&lt;/a&gt; that would add two new governing committees as well as
+provide more clarity about the powers of the &lt;a
+href="https://en.opensuse.org/openSUSE:Board"&gt;openSUSE board&lt;/a&gt;. Some members say the
+proposal would grant the board too much power and weaken the autonomy of
+volunteers, others argue that it is a necessary step to allow contributors
+outside of SUSE to make their voices heard and drive changes. Despite the impact
+that the new governance could have on the project, so far the participation by
+openSUSE members seems subdued.&lt;/p&gt;
+</description>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Cancellation support in BPF</title>
+			<link>https://lwn.net/Articles/1112695/</link>
+			<guid>https://lwn.net/Articles/1112695/</guid>
+			<dc:creator>daroc</dc:creator>
+			<description>&lt;p&gt;
+BPF programs can exit abnormally for many reasons: a loop that
+runs too long, a
+recursive function that uses too much stack, or an explicit call to
+&lt;a href="https://lwn.net/Articles/938435/"&gt;
+&lt;tt&gt;bpf_throw()&lt;/tt&gt;&lt;/a&gt;. Until now, those eventualities have all been
+implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared
+&lt;a href="https://lwn.net/ml/all/cover.1796099737.git.memxor@gmail.com/"&gt;
+a patch set&lt;/a&gt; that implements a uniform way for BPF programs to be canceled
+mid-execution. This mechanism includes a way for the kernel to automatically
+release resources held by BPF programs, opening the possibility of such programs
+being canceled in more circumstances than is currently possible, but also
+introduces a security restriction on how such programs can be loaded.
+&lt;/p&gt;
+</description>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Better response time on heterogeneous systems</title>
+			<link>https://lwn.net/Articles/1112689/</link>
+			<guid>https://lwn.net/Articles/1112689/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>The Linux CPU scheduler is the result of the work of developers over
+decades, always trying to ensure that the right processes receive the CPU
+time they need without delay.  The &lt;a href="https://lwn.net/Articles/224865/"&gt;rotating
+staircase deadline scheduler&lt;/a&gt; attempt by Con Kolivas, the &lt;a
+href="https://lwn.net/Articles/230574/"&gt;completely fair scheduler&lt;/a&gt;, the &lt;a
+href="https://lwn.net/Articles/925371/"&gt;EEVDF scheduler&lt;/a&gt;, and the &lt;a
+href="https://lwn.net/Articles/922405/"&gt;extensible scheduler class&lt;/a&gt; all have focus on
+picking the correct task to run.  But &lt;i&gt;how&lt;/i&gt; a task runs is also
+important for responsiveness, especially on today's complex CPUs.  &lt;a
+href="https://lwn.net/ml/all/20261126051429.14091-1-qyousef@layalina.io"&gt;This series from
+Qais Yousef&lt;/a&gt; is aimed at ensuring that latency-sensitive tasks not only
+run quickly, but that they run on the correct CPU, operating at the
+right frequency as well.
+</description>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Late-bound argument defaults for Python</title>
+			<link>https://lwn.net/Articles/1112333/</link>
+			<guid>https://lwn.net/Articles/1112333/</guid>
+			<dc:creator>jake</dc:creator>
+			<description>Argument defaults for Python functions are calculated when the function is
+defined, which can lead to some unexpected behavior at times.  Five years
+ago, Chris Angelico &lt;a href="https://lwn.net/Articles/875441/"&gt;proposed&lt;/a&gt; a way to
+generate those default values at run time, when the function is called, in
+&lt;a href="https://peps.python.org/pep-0671/"&gt;PEP&amp;#160;671&lt;/a&gt; ("Syntax for
+late-bound function argument defaults").  There was a lot of discussion at
+the time, along with &lt;a href="https://lwn.net/Articles/904777/"&gt;efforts&lt;/a&gt; to turn it
+into a more general &lt;a href="https://lwn.net/Articles/904900/"&gt;deferred-computation&lt;/a&gt;
+scheme, which seemed to derail the PEP.  Now, Angelico is back
+with an updated PEP that he &lt;a
+href="https://discuss.python.org/t/pep-671-syntax-for-late-bound-function-argument-defaults/110297"&gt;posted
+for discussion&lt;/a&gt; at the end of November.
+</description>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Progress in the slow removal of high memory</title>
+			<link>https://lwn.net/Articles/1111617/</link>
+			<guid>https://lwn.net/Articles/1111617/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>The Linux kernel has evolved considerably over the years, a process that
+often requires moving beyond core architectural decisions that no longer
+make sense.  Doing so can take a long time; the &lt;a
+href="https://lwn.net/Articles/424657/"&gt;removal of the big kernel lock&lt;/a&gt; required a
+focused effort over many years.  The high-memory abstraction is another
+aspect of the kernel's design that reflects an earlier era; on current
+systems, it adds considerable complexity without bringing any benefits.
+Removing high memory will be a multi-year task, but it would appear that
+the pace of this work is about to pick up somewhat.
+</description>
+			<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+		</item>
+		<item>
+			<title>Larson: How does your timezone affect CVE dwell times?</title>
+			<link>https://lwn.net/Articles/1116171/</link>
+			<guid>https://lwn.net/Articles/1116171/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Seth Larson, security developer-in-residence for the Python Software
+Foundation, has written an &lt;a
+href="https://sethmlarson.dev/how-does-your-timezone-affect-cve-dwell-times"&gt;interesting
+blog post&lt;/a&gt; looking at the "dwell times" for vulnerabilities&amp;mdash;the time
+between the publication of a CVE and the start of the next work period in a time
+zone.&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;&lt;strong&gt;Don't publish vulnerabilities on Friday or Saturday&lt;/strong&gt;, they represent
+the highest discrepancy between timezones. Especially not Friday: some regions
+will get time to work before the weekend, and other timezones will have already
+started their weekend.&lt;/p&gt;
+
+&lt;p&gt;&lt;strong&gt;Do publish vulnerabilities on Monday, Tuesday, Wednesday, and
+Thursday&lt;/strong&gt;. "&lt;a href="https://en.wikipedia.org/wiki/Patch_Tuesday"&gt;Patch
+Tuesday&lt;/a&gt;" is optimal for a reason, these days have lower discrepancies
+between timezones.&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;It may or may not be possible to follow Larson's advice for any given
+vulnerability, but it may be helpful to consider the timing for users around the
+world.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Wed, 23 Dec 2026 14:37:56 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Wednesday</title>
+			<link>https://lwn.net/Articles/1116170/</link>
+			<guid>https://lwn.net/Articles/1116170/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), &lt;b&gt;Debian&lt;/b&gt; (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), &lt;b&gt;Fedora&lt;/b&gt; (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo, ocaml-calendar, ocaml-camlbz2, ocaml-camlidl, ocaml-camlimages, ocaml-camlp-streams, ocaml-camlp5, ocaml-camlp5-buildscripts, ocaml-camlpdf, ocaml-camomile, ocaml-capitalization, ocaml-checkseum, ocaml-cinaps, ocaml-cmdliner, ocaml-compiler-libs-janestreet, ocaml-cpdf, ocaml-cppo, ocaml-crowbar, ocaml-cryptokit, ocaml-csexp, ocaml-csv, ocaml-ctypes, ocaml-cudf, ocaml-curl, ocaml-curses, ocaml-dbus, ocaml-decompress, ocaml-domain-name, ocaml-dose3, ocaml-dune, ocaml-easy-format, ocaml-expat, ocaml-extlib, ocaml-facile, ocaml-fieldslib, ocaml-fileutils, ocaml-findlib, ocaml-fmt, ocaml-fpath, ocaml-gen, ocaml-gettext, ocaml-graphics, ocaml-gsl, ocaml-integers, ocaml-intrinsics-kernel, ocaml-jane-street-headers, ocaml-jsonm, ocaml-jst-config, ocaml-lablgl, ocaml-lablgtk, ocaml-lablgtk3, ocaml-labltk, ocaml-lacaml, ocaml-lambda-term, ocaml-libvirt, ocaml-linenoise, ocaml-logs, ocaml-luv, ocaml-lwt, ocaml-mccs, ocaml-mdx, ocaml-menhir, ocaml-merlin, ocaml-mew, ocaml-mew-vi, ocaml-mlgmpidl, ocaml-mlmpfr, ocaml-monolith, ocaml-mtime, ocaml-mysql, ocaml-num, ocaml-obuild, ocaml-ocamlbuild, ocaml-ocamlgraph, ocaml-ocamlnet, ocaml-ocp-indent, ocaml-ocplib-endian, ocaml-ocplib-simplex, ocaml-omake, ocaml-omd, ocaml-opam-0install-cudf, ocaml-opam-file-format, ocaml-optint, ocaml-ounit, ocaml-out-channel-redirect, ocaml-parmap, ocaml-parsexp, ocaml-patch, ocaml-pcre2, ocaml-perl4caml, ocaml-postgresql, ocaml-pp, ocaml-pprint, ocaml-ppx-assert, ocaml-ppx-base, ocaml-ppx-bench, ocaml-ppx-bin-prot, ocaml-ppx-cold, ocaml-ppx-compare, ocaml-ppx-custom-printf, ocaml-ppx-derivers, ocaml-ppx-deriving, ocaml-ppx-deriving-yaml, ocaml-ppx-deriving-yojson, ocaml-ppx-enumerate, ocaml-ppx-expect, ocaml-ppx-fields-conv, ocaml-ppx-globalize, ocaml-ppx-hash, ocaml-ppx-here, ocaml-ppx-inline-test, ocaml-ppx-let, ocaml-ppx-optcomp, ocaml-ppx-sexp-conv, ocaml-ppx-stable-witness, ocaml-ppx-variants-conv, ocaml-ppx_devtools, ocaml-ppxlib, ocaml-ppxlib-jane, ocaml-psmt2-frontend, ocaml-ptmap, ocaml-pyml, ocaml-qcheck, ocaml-qtest, ocaml-re, ocaml-react, ocaml-res, ocaml-result, ocaml-rresult, ocaml-SDL, ocaml-sedlex, ocaml-sexplib, ocaml-sexplib0, ocaml-sha, ocaml-spdx-licenses, ocaml-sqlite, ocaml-ssl, ocaml-stdcompat, ocaml-stdio, ocaml-stdlib-random, ocaml-store, ocaml-swhid-core, ocaml-tar, ocaml-testo, ocaml-time-now, ocaml-topkg, ocaml-trie, ocaml-unionfind, ocaml-uucd, ocaml-uucp, ocaml-uunf, ocaml-uuseg, ocaml-uutf, ocaml-variantslib, ocaml-version, ocaml-xml-light, ocaml-xmlm, ocaml-xmlrpc-light, ocaml-yaml, ocaml-yamlx, ocaml-yojson, ocaml-zarith, ocaml-zed, ocaml-zip, ocaml-zmq, ocamlify, ocamlmod, opam, perl-Net-SSLeay, planets, plplot, prooftree, prusa-slicer, python-aiohttp, python-configobj, rocq, rocq-stdlib, ser2net, supermin, unison, utop, virt-top, virt-v2v, why3, xen, z3, and zenon), &lt;b&gt;Mageia&lt;/b&gt; (gstreamer1.0-plugins-bad, gstreamer1.0-plugins-base, and gstreamer1.0-plugins-good), &lt;b&gt;SUSE&lt;/b&gt; (cockpit, cockpit-machines, cosign, distribution, dpkg, ffmpeg, freerdp, frr, glibc, google-extension-manager, google-guest-agent, json-glib, libmodulemd, librelp, libsndfile, libsoup, libssh, netpbm, open-vm-tools, openssh, perl, perl-Error, perl-File-Path, perl-Net-DNS, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, postgresql15, python-httpx, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-soupsieve, python-tornado6, python3, python311, python36, quagga, rsyslog, samba, shadow, strongswan, t1utils, tomcat, tomcat10, xdg-desktop-portal, and xen), and &lt;b&gt;Ubuntu&lt;/b&gt; (libcaca, linux-nvidia-bos, and php5, php7.0, php7.2, php7.4).
+</description>
+			<pubDate>Wed, 23 Dec 2026 14:11:12 +0000</pubDate>
+		</item>
+		<item>
+			<title>Two stable kernels to spread holiday cheer</title>
+			<link>https://lwn.net/Articles/1115828/</link>
+			<guid>https://lwn.net/Articles/1115828/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Greg Kroah-Hartman has announced the release of the &lt;a
+href="https://lwn.net/Articles/1115829/"&gt;7.3.11&lt;/a&gt; and &lt;a
+href="https://lwn.net/Articles/1115833/"&gt;6.18.71&lt;/a&gt; stable kernels. Each contains a number of
+important fixes throughout the tree. Users are encouraged to upgrade.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Wed, 23 Dec 2026 14:01:53 +0000</pubDate>
+		</item>
+		<item>
+			<title>Unpatched vulnerability affecting Forgejo instances</title>
+			<link>https://lwn.net/Articles/1115798/</link>
+			<guid>https://lwn.net/Articles/1115798/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;The &lt;a href="https://forgejo.org/"&gt;Forgejo&lt;/a&gt; code-collaboration project has
+&lt;a href="https://floss.social/@forgejo/117831604053194879"&gt;reported&lt;/a&gt; that
+there is an unpatched vulnerability that can be exploited by logged-in users
+through its &lt;a
+href="https://forgejo.org/docs/latest/user/actions/overview/"&gt;Forgejo
+Actions&lt;/a&gt; continuous-integration system. There are not many details as of yet,
+but the project recommends disabling Forgejo Actions until a fix is
+available&amp;mdash;it is unclear, however, when that will be.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Tue, 22 Dec 2026 21:55:36 +0000</pubDate>
+		</item>
+		<item>
+			<title>Zotero 11 released</title>
+			<link>https://lwn.net/Articles/1115788/</link>
+			<guid>https://lwn.net/Articles/1115788/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://www.zotero.org/blog/zotero-11/"&gt;Version 11&lt;/a&gt; of the &lt;a
+href="https://www.zotero.org/"&gt;Zotero&lt;/a&gt; open-source reference management tool
+has been released. Notable changes in this release include the ability to open
+multiple main windows and library tabs, ability to use advanced search syntax in
+the quick search bar, extended date support, and performance improvements.&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+In our tests, a library of 20,000 items appears about 30% sooner after launch,
+and libraries with 50,000 items load twice as fast. Zotero also uses up to 30%
+less memory at startup.
+&lt;/blockquote&gt;
+
+&lt;p&gt;LWN &lt;a href="https://lwn.net/Articles/1007270/"&gt;last covered&lt;/a&gt; Zotero in
+February&amp;#160;2025. See the &lt;a
+href="https://www.zotero.org/support/changelog"&gt;changelog&lt;/a&gt; for a more
+comprehensive list of what's new in this release.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Tue, 22 Dec 2026 16:14:34 +0000</pubDate>
+		</item>
+	</channel>
+</rss>
