@@ -1,0 +1,208 @@
+<rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+	<channel>
+		<title>LWN.net</title>
+		<link>https://lwn.net</link>
+		<description> LWN.net is a comprehensive source of news and opinions from
+        and about the Linux community.  This is the main LWN.net feed,
+        listing all articles which are posted to the site front page.
+</description>
+		<language>en-us</language>
+		<pubDate>Sat, 02 Jan 2027 20:19:29 +0000</pubDate>
+		<lastBuildDate>Sat, 02 Jan 2027 20:19:29 +0000</lastBuildDate>
+		<docs>https://www.rssboard.org/rss-specification</docs>
+		<webMaster>lwn@lwn.net</webMaster>
+		<ns0:link href="https://zhangyoufu.github.io/lwn/rss.rdf" rel="self" type="application/rss+xml" />
+		<ns0:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
+		<item>
+			<title>Security updates for Friday</title>
+			<link>https://lwn.net/Articles/1117214/</link>
+			<guid>https://lwn.net/Articles/1117214/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (kernel, python-django, and srt), &lt;b&gt;Fedora&lt;/b&gt; (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), &lt;b&gt;SUSE&lt;/b&gt; (butane, cockpit-machines-360, ghostty, grafana, libmbedtls24, libraptor-devel, podman, python311, steampipe, and xrootd-client), and &lt;b&gt;Ubuntu&lt;/b&gt; (linux-raspi).
+</description>
+			<pubDate>Fri, 01 Jan 2027 14:09:11 +0000</pubDate>
+		</item>
+		<item>
+			<title>Niri 26.12 released</title>
+			<link>https://lwn.net/Articles/1117144/</link>
+			<guid>https://lwn.net/Articles/1117144/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;&lt;a href="https://github.com/niri-wm/niri/releases/tag/v26.12"&gt;Version
+26.12&lt;/a&gt; of the &lt;a href="https://github.com/niri-wm/niri#readme"&gt;niri&lt;/a&gt;
+scrollable-tiling Wayland compositor has been released. Some of the notable
+changes in this release include new keybinding features for creating shortcuts,
+addition of remote access features, enhancements for ultra-wide monitors, and
+many other improvements. LWN &lt;a
+href="https://lwn.net/Articles/1025866/"&gt;covered&lt;/a&gt; niri in July 2025.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Thu, 31 Dec 2026 14:17:58 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Thursday</title>
+			<link>https://lwn.net/Articles/1117143/</link>
+			<guid>https://lwn.net/Articles/1117143/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (activemq, ark, collectd, imagemagick, kernel, and wpa), &lt;b&gt;Fedora&lt;/b&gt; (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), &lt;b&gt;Gentoo&lt;/b&gt; (Portage), &lt;b&gt;Mageia&lt;/b&gt; (inih, jxrlib, kernel, and openvpn), &lt;b&gt;Slackware&lt;/b&gt; (libvncserver and rsync), &lt;b&gt;SUSE&lt;/b&gt; (amazon-ecs-init, axis, diffutils, gimp, grub2, gtk-vnc, haproxy, krb5, kubernetes1.23, kubernetes1.25, kubernetes1.26, ldb, samba, sssd, talloc, tevent, libQt6Pdf6, libsdb2_6_2, perl-Net-SSLeay, psqlODBC, python-soupsieve, rsyslog, sccache, sqlite3, tekton-cli, valkey, wpa_supplicant, xmlgraphics-batik, and xmlgraphics-fop), and &lt;b&gt;Ubuntu&lt;/b&gt; (graphviz, libbluray, libtirpc, linux-realtime, linux-realtime-7.0, ocaml-cry, liquidsoap, and sox).
+</description>
+			<pubDate>Thu, 31 Dec 2026 14:03:58 +0000</pubDate>
+		</item>
+		<item>
+			<title>Three stable kernels for Wednesday</title>
+			<link>https://lwn.net/Articles/1117028/</link>
+			<guid>https://lwn.net/Articles/1117028/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Greg Kroah-Hartman has announced the release of the &lt;a
+href="https://lwn.net/Articles/1117029/"&gt;6.12.124&lt;/a&gt;, &lt;a
+href="https://lwn.net/Articles/1117030/"&gt;6.6.167&lt;/a&gt;, and &lt;a
+href="https://lwn.net/Articles/1117031/"&gt;6.1.197&lt;/a&gt; stable kernels. He has also &lt;a
+href="https://lwn.net/ml/all/2026123052-passably-asleep-5e84@gregkh/"&gt;explained&lt;/a&gt;
+why there was no -rc announcement ahead of their release:&lt;/p&gt;
+
+&lt;blockquote class="bq"&gt;
+&lt;p&gt;I was trying to take it a bit easy over the holiday break, but the
+constant "why isn't this CVE fix in this older LTS kernel release yet"
+emails finally wore me down.  These releases all contain a few handfuls
+of known kernel bugfixes that have all been in newer kernel releases
+(i.e. 6.18.y and newer) and so users of those kernels have benefited
+from those fixes.  But for those odd users who still rely on the older
+LTS releases for some reason, here's some releases for these issues that
+you are now free to upgrade to in order to feel better (you can just
+ignore the other few hundred unfixed CVEs in those trees for some reason
+just fine allowing yourself to stick to these old kernel trees, so hey,
+whatever makes you sleep better...)&lt;/p&gt;
+
+&lt;p&gt;Anyway, that's why these are out, and yes, anyone still using these LTS
+kernels should update in order to get these fixes.  Normal -rc stable
+release cycles will resume next week when we start to dig out under the
+huge onslaught of the -rc1 merge window (I count over 2500 cc: stable
+patches so far in that release, with I'm sure more to come...)&lt;/p&gt;
+&lt;/blockquote&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Wed, 30 Dec 2026 13:59:55 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Wednesday</title>
+			<link>https://lwn.net/Articles/1117027/</link>
+			<guid>https://lwn.net/Articles/1117027/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (exim4, ruby-mustache, and samba), &lt;b&gt;Fedora&lt;/b&gt; (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval, and seamonkey), &lt;b&gt;Gentoo&lt;/b&gt; (glibc), &lt;b&gt;Mageia&lt;/b&gt; (aide, armagetron, graphicsmagick, imagemagick, oath-toolkit, openssl, plexus-utils, webkit2, and zoneminder), &lt;b&gt;Slackware&lt;/b&gt; (glibc and openssh), &lt;b&gt;SUSE&lt;/b&gt; (blosc2-devel, chromedriver, corepack24, cpp7, dcmtk, glibc, grub2, helm, kernel, kubernetes1.24, kubernetes1.27, kubernetes1.28, kyverno, minidlna, openssh, perl, perl-timedate, perl-yaml-tiny, python-opentelemetry-api, python-urllib3, python-urllib3_1, and python313-pydantic-settings), and &lt;b&gt;Ubuntu&lt;/b&gt; (condor, cryptsetup, sqlite3, and ukui-control-center).
+</description>
+			<pubDate>Wed, 30 Dec 2026 13:50:41 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Tuesday</title>
+			<link>https://lwn.net/Articles/1116900/</link>
+			<guid>https://lwn.net/Articles/1116900/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (condor, imagemagick, mariadb, pound, and xen), &lt;b&gt;Fedora&lt;/b&gt; (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and wide-dhcpv6), &lt;b&gt;Mageia&lt;/b&gt; (libnfs and sudo), &lt;b&gt;Red Hat&lt;/b&gt; (container-tools:rhel8 and gvisor-tap-vsock), &lt;b&gt;SUSE&lt;/b&gt; (cockpit, cockpit-machines, cosign, distribution, freerdp, frr, google-extension-manager, google-guest-agent, json-glib, kernel, libmodulemd, librelp, libsndfile, libssh, netpbm, openssh, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-tornado6, samba, strongswan, tomcat10, Trento and related packages, and xdg-desktop-portal), and &lt;b&gt;Ubuntu&lt;/b&gt; (charls, curl, jpeg-xl, and rsyslog).
+</description>
+			<pubDate>Tue, 29 Dec 2026 14:10:09 +0000</pubDate>
+		</item>
+		<item>
+			<title>A pause for man-pages maintenance</title>
+			<link>https://lwn.net/Articles/1116771/</link>
+			<guid>https://lwn.net/Articles/1116771/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>Alejandro Colomar, the maintainer of the Linux man pages (among other
+things), has &lt;a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan"&gt;let it be known&lt;/a&gt;
+that support for this work has dried up.
+&lt;p&gt;
+&lt;blockquote class="bq"&gt;
+	I'm sorry, but I cannot sustain this work economically any more,
+	and will temporarily and indefinitely stop working on both the
+	Linux man-pages project and the shadow project.
+&lt;/blockquote&gt;
+&lt;p&gt;
+Hopefully some new support will come along and that important work can
+continue.</description>
+			<pubDate>Mon, 28 Dec 2026 20:09:02 +0000</pubDate>
+		</item>
+		<item>
+			<title>OpenSSH 10.7 released</title>
+			<link>https://lwn.net/Articles/1116736/</link>
+			<guid>https://lwn.net/Articles/1116736/</guid>
+			<dc:creator>corbet</dc:creator>
+			<description>&lt;a href="https://lwn.net/ml/all/616bb0c7ae99fba7@cvs.openbsd.org"&gt;OpenSSH
+10.7&lt;/a&gt; has been released with "&lt;q&gt;an unprecedented number of bug
+fixes&lt;/q&gt;".
+&lt;p&gt;
+&lt;blockquote class="bq"&gt;
+	This release also constitutes the OpenSSH project's initial
+	response to the growing uncertainty about classical cryptography,
+	especially Finite Field cryptography and Elliptic Curve
+	cryptography in 256-bit prime fields. Our focus is to facilitate
+	the move to post-quantum cryptography as quickly as possible, to
+	prefer interim classical algorithms with increased security margin
+	for cases where this is not immediately practical and to accelerate
+	deprecation of classical algorithms, starting with those with the
+	least security margin.
+&lt;/blockquote&gt;
+&lt;p&gt;
+The list of changes is long and includes some new cryptographic algorithms,
+along with lots of fixes and general tightening of security.</description>
+			<pubDate>Mon, 28 Dec 2026 15:12:20 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Monday</title>
+			<link>https://lwn.net/Articles/1116733/</link>
+			<guid>https://lwn.net/Articles/1116733/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;AlmaLinux&lt;/b&gt; (valkey), &lt;b&gt;Debian&lt;/b&gt; (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), &lt;b&gt;Fedora&lt;/b&gt; (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), &lt;b&gt;Mageia&lt;/b&gt; (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), &lt;b&gt;Slackware&lt;/b&gt; (bind, floppy, lz4, nethack, and stunnel), &lt;b&gt;SUSE&lt;/b&gt; (avahi, ca-certificates-mozilla, cosign, distribution, freerdp, glibc, grub2, ImageMagick, json-glib, kernel, kubernetes, kubernetes-old, kubernetes1.23, kubernetes1.24, ldb, samba, sssd, talloc, tevent, libimobiledevice, librelp, libsndfile, libsoup, open-vm-tools, perl-Net-SSLeay, perl-XML-LibXML, psqlODBC, python-tornado, samba, sssd, talloc, tevent, shadow, spamassassin, strongswan, valkey, wpa_supplicant, and xdg-desktop-portal), and &lt;b&gt;Ubuntu&lt;/b&gt; (anacron, php8.1, pillow, sudo, and vim).
+</description>
+			<pubDate>Mon, 28 Dec 2026 14:12:43 +0000</pubDate>
+		</item>
+		<item>
+			<title>Ruby 4.1 released</title>
+			<link>https://lwn.net/Articles/1116502/</link>
+			<guid>https://lwn.net/Articles/1116502/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;As is customary, the &lt;a href="https://www.ruby-lang.org/en/"&gt;Ruby project&lt;/a&gt;
+has made its annual Christmas release. &lt;a
+href="https://www.ruby-lang.org/en/news/2026/12/25/ruby-4-1-0-released/"&gt;Version&amp;#160;4.1.0&lt;/a&gt;
+of Ruby is now available. Notable changes in this release include reduced memory
+usage, post-quantum cryptography (PQC) support, better parallel execution, and
+performance improvements for ZJIT, the just-in-time compiler that was introduced
+in Ruby&amp;#160;4.0 as the next generation of YJIT. See the &lt;a
+href="https://docs.ruby-lang.org/en/master/NEWS/NEWS-4_1_0_md.html"&gt;&lt;tt&gt;NEWS&lt;/tt&gt;&lt;/a&gt; file
+for full details.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Fri, 25 Dec 2026 17:25:31 +0000</pubDate>
+		</item>
+		<item>
+			<title>Anacron backdoor discovered in Debian</title>
+			<link>https://lwn.net/Articles/1116500/</link>
+			<guid>https://lwn.net/Articles/1116500/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>&lt;p&gt;Charlie Schaezlein &lt;a
+href="https://lwn.net/ml/all/CAHe7fjLt4GbuJA3_iifaV3HcXJ7fZVisknayqD_0VQ5Doa+E_A@mail.gmail.com/"&gt;reported&lt;/a&gt;
+a backdoor in &lt;tt&gt;anacron&lt;/tt&gt; in Debian packages, affecting versions 2.3-46
+through 2.3-53, that was &lt;a
+href="https://salsa.debian.org/debian/anacron/-/commit/2ae4c0027845700e4ac8a9031c1804a0b318c8eb?pow_referer=https%3A%2F%2Flwn.net%2F"&gt;added&lt;/a&gt;
+in December 2025 as a &lt;a
+href="https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1120956"&gt;bug
+fix&lt;/a&gt;. His announcement contains details on the backdoor and a Python script
+to check if &lt;tt&gt;anacron&lt;/tt&gt; is vulnerable.&lt;/p&gt;
+
+&lt;p&gt;There is an &lt;a
+href="https://launchpad.net/ubuntu/+source/anacron/2.3-50ubuntu1.1"&gt;updated
+package for Ubuntu&lt;/a&gt;, but no &lt;a
+href="https://www.debian.org/security/#DSAS"&gt;Debian Security Advisory&lt;/a&gt; (DSA)
+or updated package for Debian as of yet.&lt;/p&gt;
+
+&lt;p&gt;&lt;/p&gt;</description>
+			<pubDate>Fri, 25 Dec 2026 17:18:31 +0000</pubDate>
+		</item>
+		<item>
+			<title>Security updates for Friday</title>
+			<link>https://lwn.net/Articles/1116495/</link>
+			<guid>https://lwn.net/Articles/1116495/</guid>
+			<dc:creator>jzb</dc:creator>
+			<description>Security updates have been issued by &lt;b&gt;Debian&lt;/b&gt; (c-ares), &lt;b&gt;Fedora&lt;/b&gt; (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), &lt;b&gt;Mageia&lt;/b&gt; (hivex), &lt;b&gt;SUSE&lt;/b&gt; (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and &lt;b&gt;Ubuntu&lt;/b&gt; (expat).
+</description>
+			<pubDate>Fri, 25 Dec 2026 14:24:02 +0000</pubDate>
+		</item>
+	</channel>
+</rss>
